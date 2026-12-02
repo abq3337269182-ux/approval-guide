@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>日本电车交通费报销｜操作手册</title><style>
+<html lang="zh-CN" data-lang="zh" data-title-zh="日本电车交通费报销｜操作手册" data-title-ja="電車代の精算｜Lark操作ガイド"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>日本电车交通费报销｜操作手册</title><script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var l=(q==='ja'||q==='zh')?q:(localStorage.getItem('approvalGuideLang')||'zh');document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='ja'?'ja':'zh-CN');}catch(e){}})();</script><style>
 /* guide-manual-v2 :: Manual Stylesheet (zero external dependencies) */
 :root{
   --guide-paper:#faf7ef;
@@ -261,7 +261,7 @@ dialog::backdrop{background:#191b18bf}
 h1,h2,h3{text-wrap:balance}
 .cover-plate{border:1px solid var(--guide-line);background:var(--guide-panel);padding:0}
 .cover-rule{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;padding:12px 16px;background:var(--guide-action);color:#ffffff;font-size:19px;font-weight:700;line-height:1.4}
-.cover-rule .rule-meta{font-size:15px;font-weight:400;color:#e7f0e7;white-space:nowrap}
+.cover-rule .rule-meta{font-size:15px;font-weight:400;color:#e7f0e7}
 .cover-plate .art{display:block;width:100%;padding:12px}
 .fig-zoom-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding-top:8px;border-top:1px solid var(--guide-line);font-size:15px;color:#4b504b}
 .zoom-tag{white-space:nowrap;border:1px solid var(--guide-line);padding:1px 8px;background:var(--guide-paper);color:var(--guide-ink)}
@@ -269,13 +269,80 @@ h1,h2,h3{text-wrap:balance}
 .visual-plate{max-width:820px}
 .visual-stack{display:grid;gap:24px;margin-top:24px}
 @media (max-width:600px){.cover-rule{font-size:17px;padding:10px 12px}.cover-plate .art{padding:8px}}
-</style></head><body><header class="masthead"><div><a href="../">审批说明首页</a><span class="system-label">Lark 审批</span></div></header><main id="top">
-<h1>日本电车交通费报销</h1>
-<div class="cover"><div class="cover-plate"><p class="cover-rule"><span>报销前提：必须有安排人同意或指派的因公电车出行，才认可报销。</span><span class="rule-meta">按趟提交 · 仅限日元</span></p><button class="art" type="button" data-enlarge aria-label="放大：三步看懂日本电车交通费报销"><svg class="diagram-plate" viewBox="0 0 1120 322" aria-hidden="true" focusable="false">
+/* Shared Bilingual ZH/JA Styles & Topbar Language Switcher */
+html[data-lang="zh"] .l-ja,
+html:not([data-lang]) .l-ja { display: none !important; }
+html[data-lang="ja"] .l-zh { display: none !important; }
+
+html[data-lang="ja"] {
+  --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif SC", serif;
+  --sans: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Microsoft YaHei", sans-serif;
+}
+html[data-lang="ja"] body,
+html[data-lang="ja"] .approval-site,
+html[data-lang="ja"] .task-first {
+  font-family: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Microsoft YaHei", sans-serif;
+}
+html[data-lang="ja"] h1,
+html[data-lang="ja"] h2,
+html[data-lang="ja"] .task-first h1,
+html[data-lang="ja"] .purchase-route h2 {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif SC", serif;
+  font-feature-settings: "palt" 1;
+}
+
+.header-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1.5px solid #155247;
+  background: #fffef8;
+  border-radius: 3px;
+  overflow: hidden;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.lang-switch button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #155247;
+  font: 700 15px/1 "Hiragino Sans", "Yu Gothic UI", "Microsoft YaHei", sans-serif;
+  min-height: 36px;
+  min-width: 58px;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background-color .12s ease, color .12s ease;
+}
+.lang-switch button + button {
+  border-left: 1.5px solid #155247;
+}
+.lang-switch button[aria-pressed="true"] {
+  background: #155247;
+  color: #ffffff;
+}
+.lang-switch button:hover:not([aria-pressed="true"]) {
+  background: #e7f0e7;
+}
+.lang-switch button:focus-visible {
+  outline: 3px solid #0057b8;
+  outline-offset: -3px;
+}
+@media (max-width: 560px) {
+  .header-tools { gap: 8px; }
+  .lang-switch button { font-size: 14px; min-width: 52px; padding: 0 10px; min-height: 36px; }
+}
+
+</style></head><body><header class="masthead"><div><a href="../"><span class="l-zh">审批说明首页</span><span class="l-ja">承認ガイドTOP</span></a><div class="header-tools"><span class="system-label"><span class="l-zh">Lark 审批</span><span class="l-ja">Lark承認</span></span><div class="lang-switch" role="group" aria-label="Language / 言語切替"><button type="button" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" data-set-lang="ja" aria-pressed="false">日本語</button></div></div></div></header><main id="top">
+<h1><span class="l-zh">日本电车交通费报销</span><span class="l-ja">電車代の精算</span></h1>
+<div class="cover"><div class="cover-plate"><p class="cover-rule"><span><span class="l-zh">报销前提：必须有安排人同意或指派的因公电车出行，才认可报销。</span><span class="l-ja">精算の前提：業務上の外出を依頼・承認された移動のみ精算できます（私用や自己判断での外出は対象外）。</span></span><span class="rule-meta"><span class="l-zh">按趟提交 · 仅限日元</span><span class="l-ja">1回の外出につき1件（往復はまとめて申請）・日本円（JPY）のみ</span></span></p><button class="art" type="button" data-enlarge aria-label="放大：三步看懂日本电车交通费报销" data-aria-ja="拡大：3ステップでわかる電車代の精算"><svg class="diagram-plate l-zh" viewBox="0 0 1120 322" aria-hidden="true" focusable="false">
   <desc>三步看懂日本电车交通费报销：第一步填出行日期、事由与起止站、日元车费；第二步上传车票领收书或当日交通卡明细；第三步出现出行安排人审批栏时单选安排人并提交，未出现则直接提交。</desc>
   <rect x="0" y="0" width="1120" height="322" fill="#fffef8"/>
-
-  <!-- Step 1 -->
   <rect x="20" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
   <circle cx="62" cy="64" r="21" fill="#155247"/>
   <text x="62" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">1</text>
@@ -287,10 +354,7 @@ h1,h2,h3{text-wrap:balance}
   <text x="58" y="205" fill="#181b18" font-size="19">事由＋起止站（往返合 1 笔）</text>
   <rect x="42" y="232" width="288" height="44" fill="#ffffff" stroke="#bdb9ad"/>
   <text x="58" y="261" fill="#181b18" font-size="19" font-weight="700">实际电车费（JPY 日元）</text>
-
   <path d="M362 160h24m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
-  <!-- Step 2 -->
   <rect x="394" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
   <circle cx="436" cy="64" r="21" fill="#155247"/>
   <text x="436" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">2</text>
@@ -303,10 +367,7 @@ h1,h2,h3{text-wrap:balance}
   <rect x="416" y="218" width="288" height="58" fill="#ffffff" stroke="#155247" stroke-width="1.5"/>
   <text x="434" y="244" fill="#155247" font-size="20" font-weight="700">当日交通卡明细</text>
   <text x="434" y="267" fill="#4b504b" font-size="16.5">只加电车扣费，跳过充值／物販</text>
-
   <path d="M736 160h24m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
-  <!-- Step 3 -->
   <rect x="768" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
   <circle cx="810" cy="64" r="21" fill="#155247"/>
   <text x="810" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">3</text>
@@ -318,256 +379,373 @@ h1,h2,h3{text-wrap:balance}
   <rect x="790" y="218" width="288" height="58" fill="#ffffff" stroke="#bdb9ad"/>
   <text x="808" y="244" fill="#4b504b" font-size="18">页面没出现选人框？</text>
   <text x="808" y="267" fill="#4b504b" font-size="17">直接提交，Lark 自动流转</text>
-</svg><span class="fig-zoom-bar" aria-hidden="true"><span>先扫一眼三步流程，或按目录直达对应章节</span><span class="zoom-tag">放大</span></span></button></div><nav class="cover-toc" aria-label="办事目录" data-guide-nav="cover"><h2>办事目录</h2><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span>报销前提与流向</span></a>
-<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span>找到 Lark 入口</span></a>
-<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span>填表与准备凭证</span></a>
-<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span>查进度与常见问题</span></a></nav></div>
+</svg><svg class="diagram-plate l-ja" viewBox="0 0 1120 322" aria-hidden="true" focusable="false">
+  <desc>3ステップでわかる電車代の精算：1. 乗車日・経路・運賃（JPY）を入力、2. きっぷの領収書または当日分のICカード利用履歴を添付、3. 外出依頼者欄が表示されたら1名を選んで提出（表示されなければそのまま提出）。</desc>
+  <rect x="0" y="0" width="1120" height="322" fill="#fffef8"/>
+  <rect x="20" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
+  <circle cx="62" cy="64" r="21" fill="#155247"/>
+  <text x="62" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">1</text>
+  <text x="96" y="73" fill="#18574a" font-size="23" font-weight="700">経路と運賃を入力</text>
+  <line x1="42" y1="100" x2="330" y2="100" stroke="#d0ccc3"/>
+  <rect x="42" y="120" width="288" height="44" fill="#ffffff" stroke="#bdb9ad"/>
+  <text x="56" y="149" fill="#181b18" font-size="18">乗車日（初期値は当日）</text>
+  <rect x="42" y="176" width="288" height="44" fill="#ffffff" stroke="#bdb9ad"/>
+  <text x="56" y="205" fill="#181b18" font-size="17.5">目的・発着駅（往復は1件）</text>
+  <rect x="42" y="232" width="288" height="44" fill="#ffffff" stroke="#bdb9ad"/>
+  <text x="56" y="261" fill="#181b18" font-size="18" font-weight="700">電車代の実費（日本円 JPY）</text>
+  <path d="M362 160h24m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="394" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
+  <circle cx="436" cy="64" r="21" fill="#155247"/>
+  <text x="436" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">2</text>
+  <text x="470" y="73" fill="#18574a" font-size="23" font-weight="700">乗車の証明を添付</text>
+  <line x1="416" y1="100" x2="704" y2="100" stroke="#d0ccc3"/>
+  <rect x="416" y="120" width="288" height="64" fill="#ffffff" stroke="#155247" stroke-width="1.5"/>
+  <text x="432" y="147" fill="#155247" font-size="19" font-weight="700">きっぷの領収書</text>
+  <text x="432" y="172" fill="#4b504b" font-size="15.5">日付と金額を鮮明に撮影（複数可）</text>
+  <text x="560" y="206" fill="#5a564d" font-size="16" text-anchor="middle">または</text>
+  <rect x="416" y="218" width="288" height="58" fill="#ffffff" stroke="#155247" stroke-width="1.5"/>
+  <text x="432" y="243" fill="#155247" font-size="19" font-weight="700">当日分のICカード履歴</text>
+  <text x="432" y="266" fill="#4b504b" font-size="15">電車運賃のみ合計・買い物等は除く</text>
+  <path d="M736 160h24m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="768" y="18" width="332" height="284" fill="#faf7ef" stroke="#b6b5a8"/>
+  <circle cx="810" cy="64" r="21" fill="#155247"/>
+  <text x="810" y="72" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">3</text>
+  <text x="844" y="73" fill="#18574a" font-size="23" font-weight="700">依頼者を選び提出</text>
+  <line x1="790" y1="100" x2="1078" y2="100" stroke="#d0ccc3"/>
+  <rect x="790" y="120" width="288" height="82" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="1.5"/>
+  <text x="804" y="152" fill="#181b18" font-size="16.5" font-weight="700">「出行安排人审批」欄があるとき</text>
+  <text x="804" y="183" fill="#181b18" font-size="16.5">今回の外出依頼者を1名選択</text>
+  <rect x="790" y="218" width="288" height="58" fill="#ffffff" stroke="#bdb9ad"/>
+  <text x="804" y="243" fill="#4b504b" font-size="16.5">選択欄が表示されないとき</text>
+  <text x="804" y="266" fill="#4b504b" font-size="15.5">そのまま提出（Larkが自動回覧）</text>
+</svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">先扫一眼三步流程，或按目录直达对应章节</span><span class="l-ja">3ステップで全体を確認し、目次から該当箇所へ進めます</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></div><nav class="cover-toc" aria-label="办事目录" data-guide-nav="cover"><h2><span class="l-zh">办事目录</span><span class="l-ja">目次</span></h2><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span><span class="l-zh">报销前提与流向</span><span class="l-ja">精算の前提と承認ルート</span></span></a>
+<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span><span class="l-zh">找到 Lark 入口</span><span class="l-ja">Larkで申請フォームを開く</span></span></a>
+<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span><span class="l-zh">填表与准备凭证</span><span class="l-ja">入力手順と領収書・履歴の準備</span></span></a>
+<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span><span class="l-zh">查进度与常见问题</span><span class="l-ja">承認状況の確認とよくある質問</span></span></a></nav></div>
 
-<div class="layout"><nav id="guide-contents" class="side-toc" aria-label="章节目录" tabindex="-1" data-guide-nav="side" data-guide-fallback="rules"><h2>办事目录</h2><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span>报销前提与流向</span></a>
-<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span>找到 Lark 入口</span></a>
-<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span>填表与准备凭证</span></a>
-<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span>查进度与常见问题</span></a></nav><div class="content">
-<details class="mobile-toc" data-guide-mobile><summary>正在查看：<span data-guide-current>01 报销前提与流向</span></summary><nav aria-label="手机章节目录" data-guide-nav="mobile"><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span>报销前提与流向</span></a>
-<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span>找到 Lark 入口</span></a>
-<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span>填表与准备凭证</span></a>
-<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span>查进度与常见问题</span></a></nav></details>
-<article id="rules" data-guide-chapter="01" tabindex="-1" aria-labelledby="guide-ch-0"><h2 id="guide-ch-0"><span class="ordinal" aria-hidden="true">01</span><span>报销前提与流向</span></h2>
-<div class="premise-block"><p class="premise">必须有安排人同意或指派的因公出行，才认可报销。</p><p class="scope">因公电车按趟当天提交；漏提能否补报请先确认，补报时须改回实际乘车日期。</p></div>
-<section id="scope-compare"><figure class="operation visual-plate" data-window="transit-scope-compare"><figcaption>口径对照：认可报销 vs 不予报销</figcaption><button class="art" type="button" data-enlarge aria-label="放大：口径对照：认可报销 vs 不予报销"><svg class="diagram-plate" viewBox="0 0 1120 344" aria-hidden="true" focusable="false">
+<div class="layout"><nav id="guide-contents" class="side-toc" aria-label="章节目录" tabindex="-1" data-guide-nav="side" data-guide-fallback="rules"><h2><span class="l-zh">办事目录</span><span class="l-ja">目次</span></h2><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span><span class="l-zh">报销前提与流向</span><span class="l-ja">精算の前提と承認ルート</span></span></a>
+<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span><span class="l-zh">找到 Lark 入口</span><span class="l-ja">Larkで申請フォームを開く</span></span></a>
+<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span><span class="l-zh">填表与准备凭证</span><span class="l-ja">入力手順と領収書・履歴の準備</span></span></a>
+<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span><span class="l-zh">查进度与常见问题</span><span class="l-ja">承認状況の確認とよくある質問</span></span></a></nav><div class="content">
+<details class="mobile-toc" data-guide-mobile><summary><span class="l-zh">正在查看：</span><span class="l-ja">閲覧中：</span><span data-guide-current>01 报销前提与流向</span></summary><nav aria-label="手机章节目录" data-guide-nav="mobile"><a href="#rules"><span class="ordinal" aria-hidden="true">01</span><span><span class="l-zh">报销前提与流向</span><span class="l-ja">精算の前提と承認ルート</span></span></a>
+<a href="#entry"><span class="ordinal" aria-hidden="true">02</span><span><span class="l-zh">找到 Lark 入口</span><span class="l-ja">Larkで申請フォームを開く</span></span></a>
+<a href="#form"><span class="ordinal" aria-hidden="true">03</span><span><span class="l-zh">填表与准备凭证</span><span class="l-ja">入力手順と領収書・履歴の準備</span></span></a>
+<a href="#progress"><span class="ordinal" aria-hidden="true">04</span><span><span class="l-zh">查进度与常见问题</span><span class="l-ja">承認状況の確認とよくある質問</span></span></a></nav></details>
+<article id="rules" data-guide-chapter="01" tabindex="-1" aria-labelledby="guide-ch-0"><h2 id="guide-ch-0"><span class="ordinal" aria-hidden="true">01</span><span><span class="l-zh">报销前提与流向</span><span class="l-ja">精算の前提と承認ルート</span></span></h2>
+<div class="premise-block"><p class="premise"><span class="l-zh">必须有安排人同意或指派的因公出行，才认可报销。</span><span class="l-ja">業務上の外出を依頼した人、または外出を認めた人がいる場合に限り、電車代を精算できます（私用や自己判断での外出は対象外）。</span></p><p class="scope"><span class="l-zh">因公电车按趟当天提交；漏提能否补报请先确认，补报时须改回实际乘车日期。</span><span class="l-ja">業務上の電車移動は乗車当日中に1件ずつ申請します。申請漏れの後日精算が可能かは事前に確認し、後日申請する場合は実際の乗車日へ変更してください。</span></p></div>
+<section id="scope-compare"><figure class="operation visual-plate" data-window="transit-scope-compare"><figcaption><span class="l-zh">口径对照：认可报销 vs 不予报销</span><span class="l-ja">精算対象の比較：対象 vs 対象外</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：口径对照：认可报销 vs 不予报销" data-aria-ja="拡大：精算対象の比較"><svg class="diagram-plate l-zh" viewBox="0 0 1120 344" aria-hidden="true" focusable="false">
   <desc>口径对照：认可报销有安排人同意的因公电车、往返合笔、确认可补报的漏单；不计入私自外出旅游、交通卡充值与便利店物贩、采购网购</desc>
   <rect x="0" y="0" width="1120" height="344" fill="#fffef8"/>
-
-  <!-- Left: Eligible -->
   <rect x="16" y="12" width="532" height="316" fill="#ffffff" stroke="#155247" stroke-width="1.5"/>
   <rect x="16" y="12" width="532" height="54" fill="#e7f0e7"/>
   <path d="M40 39l6.5 6.5 13.5-13.5" fill="none" stroke="#155247" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="72" y="47" fill="#155247" font-size="23" font-weight="700">认可报销</text>
-
   <path d="M40 111l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="70" y="118" fill="#181b18" font-size="20" font-weight="700">有安排人同意／指派的因公电车车费</text>
   <line x1="40" y1="144" x2="524" y2="144" stroke="#e3e0d8"/>
-
   <path d="M40 185l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="70" y="192" fill="#181b18" font-size="20">同一趟因公往返（合并 1 笔提交）</text>
   <line x1="40" y1="218" x2="524" y2="218" stroke="#e3e0d8"/>
-
   <path d="M40 259l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="70" y="266" fill="#181b18" font-size="20">漏提的因公电车（确认可补报后改乘车日）</text>
-
-  <!-- Right: Excluded -->
   <rect x="572" y="12" width="532" height="316" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
   <rect x="572" y="12" width="532" height="54" fill="#f3efe4"/>
   <path d="M596 30l16 16M612 30l-16 16" fill="none" stroke="#a6271b" stroke-width="2.6" stroke-linecap="round"/>
   <text x="626" y="47" fill="#181b18" font-size="23" font-weight="700">不予报销／不走此表</text>
-
   <path d="M596 104l14.2 14.2M610.2 104l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
   <text x="624" y="118" fill="#a6271b" font-size="20" font-weight="700">私自外出、旅游，或无人安排同意的行程</text>
   <line x1="596" y1="144" x2="1080" y2="144" stroke="#e3e0d8"/>
-
   <path d="M596 178l14.2 14.2M610.2 178l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
   <text x="624" y="192" fill="#181b18" font-size="20">交通卡充值（チャージ）与便利店「物販」</text>
   <line x1="596" y1="218" x2="1080" y2="218" stroke="#e3e0d8"/>
-
   <path d="M596 252l14.2 14.2M610.2 252l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
   <text x="624" y="266" fill="#181b18" font-size="20">采购／实体店／网购请走个人垫付或公司费用</text>
-</svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure></section>
+</svg><svg class="diagram-plate l-ja" viewBox="0 0 1120 344" aria-hidden="true" focusable="false">
+  <desc>精算対象の比較：対象は依頼・承認を受けた業務上の電車代、往復まとめ申請、事前確認済みの後日申請。対象外は私用・自己判断の外出、ICチャージやコンビニ買い物、物品購入。</desc>
+  <rect x="0" y="0" width="1120" height="344" fill="#fffef8"/>
+  <rect x="16" y="12" width="532" height="316" fill="#ffffff" stroke="#155247" stroke-width="1.5"/>
+  <rect x="16" y="12" width="532" height="54" fill="#e7f0e7"/>
+  <path d="M40 39l6.5 6.5 13.5-13.5" fill="none" stroke="#155247" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="47" fill="#155247" font-size="22" font-weight="700">精算対象</text>
+  <path d="M40 111l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="118" fill="#181b18" font-size="18.5" font-weight="700">依頼・許可を受けた業務上の電車運賃</text>
+  <line x1="40" y1="144" x2="524" y2="144" stroke="#e3e0d8"/>
+  <path d="M40 185l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="192" fill="#181b18" font-size="18.5">同じ業務外出の往復（1件にまとめて申請）</text>
+  <line x1="40" y1="218" x2="524" y2="218" stroke="#e3e0d8"/>
+  <path d="M40 259l5.9 5.9 12.2-12.2" fill="none" stroke="#155247" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="266" fill="#181b18" font-size="18">申請漏れ（事前確認のうえ実際の乗車日へ変更）</text>
+  <rect x="572" y="12" width="532" height="316" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
+  <rect x="572" y="12" width="532" height="54" fill="#f3efe4"/>
+  <path d="M596 30l16 16M612 30l-16 16" fill="none" stroke="#a6271b" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="626" y="47" fill="#181b18" font-size="22" font-weight="700">精算対象外／別フォーム</text>
+  <path d="M596 104l14.2 14.2M610.2 104l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="624" y="118" fill="#a6271b" font-size="18.5" font-weight="700">私用・観光・自己判断での外出</text>
+  <line x1="596" y1="144" x2="1080" y2="144" stroke="#e3e0d8"/>
+  <path d="M596 178l14.2 14.2M610.2 178l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="624" y="192" fill="#181b18" font-size="18">ICチャージ（入金）やコンビニ買い物（物販）</text>
+  <line x1="596" y1="218" x2="1080" y2="218" stroke="#e3e0d8"/>
+  <path d="M596 252l14.2 14.2M610.2 252l-14.2 14.2" fill="none" stroke="#a6271b" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="624" y="266" fill="#181b18" font-size="18">物品購入は「個人立替」または「会社経費」へ</text>
+</svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure></section>
 <dl class="states" id="role-summary">
-<div><dt>员工因公出行</dt><dd>选出行安排人审批 → 财务核票。</dd></div>
-<div><dt>安排人本人出行</dt><dd>直接提交，高总审批 → 财务核票。</dd></div>
-<div><dt>高总本人出行</dt><dd>直接提交 → 财务核票。</dd></div>
+<div><dt><span class="l-zh">员工因公出行</span><span class="l-ja">依頼を受けて外出する場合</span></dt><dd><span class="l-zh">选出行安排人审批 → 财务核票。</span><span class="l-ja">外出依頼者を承認者に選び提出 → 経理が領収書等を確認。</span></dd></div>
+<div><dt><span class="l-zh">安排人本人出行</span><span class="l-ja">依頼者本人が外出する場合</span></dt><dd><span class="l-zh">直接提交，高总审批 → 财务核票。</span><span class="l-ja">そのまま提出してください。Larkが自動で高社長に承認依頼を送ります。</span></dd></div>
+<div><dt><span class="l-zh">高总本人出行</span><span class="l-ja">高社長本人が外出する場合</span></dt><dd><span class="l-zh">直接提交 → 财务核票。</span><span class="l-ja">そのまま提出 → 経理が領収書等を確認。</span></dd></div>
 </dl>
-<section id="approval-flow"><figure class="operation visual-plate" data-window="transit-role-flow"><figcaption>按角色关系流转示意图</figcaption><button class="art" type="button" data-enlarge aria-label="放大：按角色关系流转示意图"><svg class="diagram-plate" viewBox="0 0 1120 462" aria-hidden="true" focusable="false">
-  <desc>按角色关系审批流向：一般员工先选出行安排人审批后提交，安排人确认后财务核票；例：系统已设为免选人的出行安排人本人出行，填完直接提交后自动送高总审批再财务核票；高总本人出行免选人，直接交财务核票</desc>
+<section id="approval-flow"><figure class="operation visual-plate" data-window="transit-role-flow"><figcaption><span class="l-zh">按角色关系流转示意图</span><span class="l-ja">立場別の承認ルート</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：按角色关系流转示意图" data-aria-ja="拡大：立場別の承認ルート"><svg class="diagram-plate l-zh" viewBox="0 0 1120 462" aria-hidden="true" focusable="false">
+  <desc>按角色关系审批流向：一般员工先选出行安排人审批后提交，安排人确认后财务核票；安排人本人出行直接提交后自动送高总审批再财务核票；高总本人出行直接交财务核票。</desc>
   <rect x="0" y="0" width="1120" height="462" fill="#fffef8"/>
-
-  <!-- Row 1: General staff -->
   <rect x="16" y="14" width="1088" height="184" fill="#faf7ef" stroke="#155247" stroke-width="1.5"/>
   <rect x="36" y="30" width="198" height="36" fill="#155247"/>
   <text x="135" y="55" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">一般情况（主流程）</text>
   <text x="254" y="55" fill="#181b18" font-size="22" font-weight="700">员工因公出行</text>
-
   <rect x="36" y="86" width="336" height="90" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="1.5"/>
   <text x="56" y="123" fill="#181b18" font-size="20" font-weight="700">1. 选「出行安排人审批」后提交</text>
   <text x="56" y="156" fill="#4b504b" font-size="18">单选同意安排本次出行的人</text>
-
   <path d="M384 131h30m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
   <rect x="426" y="86" width="292" height="90" fill="#ffffff" stroke="#18574a" stroke-width="1.5"/>
   <text x="446" y="123" fill="#18574a" font-size="20" font-weight="700">2. 出行安排人确认</text>
   <text x="446" y="156" fill="#4b504b" font-size="18">确认是其安排的因公出行</text>
-
   <path d="M730 131h30m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
   <rect x="772" y="86" width="312" height="90" fill="#e7f0e7" stroke="#155247" stroke-width="1.5"/>
   <text x="792" y="123" fill="#155247" font-size="20" font-weight="700">3. 财务核对票据</text>
   <text x="792" y="156" fill="#181b18" font-size="18">金额与票据相符 → 完成</text>
-
-  <!-- Row 2: Trip organizer submits own trip -->
   <rect x="16" y="214" width="1088" height="156" fill="#ffffff" stroke="#b6b5a8"/>
   <rect x="36" y="232" width="186" height="36" fill="#e5eff6" stroke="#355a76"/>
   <text x="129" y="257" text-anchor="middle" fill="#355a76" font-size="19" font-weight="700">安排人本人出行</text>
   <text x="242" y="257" fill="#4b504b" font-size="18">免选人，自动送高总审批</text>
-
   <rect x="36" y="284" width="336" height="66" fill="#faf7ef" stroke="#b6b5a8"/>
   <text x="56" y="325" fill="#181b18" font-size="20">1. 直接提交</text>
-
   <path d="M384 317h30m-9-9 9 9-9 9" fill="none" stroke="#6b685f" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
   <rect x="426" y="284" width="292" height="66" fill="#faf7ef" stroke="#355a76" stroke-width="1.5"/>
   <text x="446" y="325" fill="#181b18" font-size="20" font-weight="700">2. 高总审批</text>
-
   <path d="M730 317h30m-9-9 9 9-9 9" fill="none" stroke="#6b685f" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
-
   <rect x="772" y="284" width="312" height="66" fill="#e7f0e7" stroke="#155247"/>
   <text x="792" y="325" fill="#155247" font-size="20" font-weight="700">3. 财务核票 → 完成</text>
-
-  <!-- Row 3: Executive submits own trip -->
   <rect x="16" y="386" width="1088" height="60" fill="#faf7ef" stroke="#b6b5a8"/>
   <rect x="36" y="399" width="176" height="34" fill="#f3efe4" stroke="#b6b5a8"/>
   <text x="124" y="423" text-anchor="middle" fill="#181b18" font-size="18" font-weight="700">高总本人出行</text>
   <text x="234" y="423" fill="#181b18" font-size="19">直接提交 → 财务核票 → 完成。</text>
-</svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure></section>
+</svg><svg class="diagram-plate l-ja" viewBox="0 0 1120 462" aria-hidden="true" focusable="false">
+  <desc>立場別の承認ルート：依頼を受けて外出する場合は外出依頼者を選んで提出し経理が確認。依頼者本人の場合はそのまま提出し自動で高社長の承認を経て経理が確認。高社長本人の場合はそのまま提出し経理が確認。</desc>
+  <rect x="0" y="0" width="1120" height="462" fill="#fffef8"/>
+  <rect x="16" y="14" width="1088" height="184" fill="#faf7ef" stroke="#155247" stroke-width="1.5"/>
+  <rect x="36" y="30" width="176" height="36" fill="#155247"/>
+  <text x="124" y="55" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">基本ルート</text>
+  <text x="232" y="55" fill="#181b18" font-size="21" font-weight="700">依頼を受けて外出する場合</text>
+  <rect x="36" y="86" width="336" height="90" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="1.5"/>
+  <text x="52" y="122" fill="#181b18" font-size="18.5" font-weight="700">1. 外出依頼者を選んで提出</text>
+  <text x="52" y="155" fill="#4b504b" font-size="16.5">今回の外出を依頼・許可した1名を選択</text>
+  <path d="M384 131h30m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="426" y="86" width="292" height="90" fill="#ffffff" stroke="#18574a" stroke-width="1.5"/>
+  <text x="444" y="122" fill="#18574a" font-size="18.5" font-weight="700">2. 外出依頼者が確認</text>
+  <text x="444" y="155" fill="#4b504b" font-size="16.5">業務上の外出であることを承認</text>
+  <path d="M730 131h30m-9-9 9 9-9 9" fill="none" stroke="#155247" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="772" y="86" width="312" height="90" fill="#e7f0e7" stroke="#155247" stroke-width="1.5"/>
+  <text x="790" y="122" fill="#155247" font-size="18.5" font-weight="700">3. 経理が領収書等を確認</text>
+  <text x="790" y="155" fill="#181b18" font-size="16.5">金額と証明が一致 → 承認完了</text>
+  <rect x="16" y="214" width="1088" height="156" fill="#ffffff" stroke="#b6b5a8"/>
+  <rect x="36" y="232" width="228" height="36" fill="#e5eff6" stroke="#355a76"/>
+  <text x="150" y="257" text-anchor="middle" fill="#355a76" font-size="17.5" font-weight="700">依頼者本人が外出する場合</text>
+  <text x="284" y="257" fill="#4b504b" font-size="17">選択不要・Larkが自動で高社長へ送信</text>
+  <rect x="36" y="284" width="336" height="66" fill="#faf7ef" stroke="#b6b5a8"/>
+  <text x="56" y="325" fill="#181b18" font-size="19">1. そのまま提出</text>
+  <path d="M384 317h30m-9-9 9 9-9 9" fill="none" stroke="#6b685f" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="426" y="284" width="292" height="66" fill="#faf7ef" stroke="#355a76" stroke-width="1.5"/>
+  <text x="446" y="325" fill="#181b18" font-size="19" font-weight="700">2. 高社長が承認</text>
+  <path d="M730 317h30m-9-9 9 9-9 9" fill="none" stroke="#6b685f" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="772" y="284" width="312" height="66" fill="#e7f0e7" stroke="#155247"/>
+  <text x="792" y="325" fill="#155247" font-size="19" font-weight="700">3. 経理が確認 → 完了</text>
+  <rect x="16" y="386" width="1088" height="60" fill="#faf7ef" stroke="#b6b5a8"/>
+  <rect x="36" y="399" width="228" height="34" fill="#f3efe4" stroke="#b6b5a8"/>
+  <text x="150" y="423" text-anchor="middle" fill="#181b18" font-size="17" font-weight="700">高社長本人が外出する場合</text>
+  <text x="284" y="423" fill="#181b18" font-size="18">そのまま提出 → 経理が領収書等を確認 → 完了</text>
+</svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure></section>
 </article>
-<article id="entry" data-guide-chapter="02" tabindex="-1" aria-labelledby="guide-ch-1"><h2 id="guide-ch-1"><span class="ordinal" aria-hidden="true">02</span><span>找到 Lark 入口</span></h2>
-<p>正式开放后，在 Lark 依次打开「审批 → 发起申请 → 财务 → 日本电车交通费报销」。当前如仅在「实验区」内测，请勿提交真实报销；找不到入口请联系财务。</p>
-<figure class="operation" data-window="transit-entry-all"><figcaption><span>一图找入口：① 审批 → ② 发起申请 → ③ 日本电车交通费报销（位置示意）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：一图找入口（审批 → 发起申请 → 财务）"><svg class="live-window" viewBox="0 0 1121 620" aria-hidden="true" focusable="false"><desc>一图找入口：在 Lark 点击左侧栏审批，点顶部发起申请，在财务分组点击日本电车交通费报销。</desc><defs><clipPath id="transit-entry-all-clip"><rect x=".5" y=".5" width="1120" height="619" rx="7"/></clipPath></defs><rect class="window" x="0.5" y="0.5" width="1120" height="619" rx="7"/><g clip-path="url(#transit-entry-all-clip)"><path class="left" d="M0 0h188v620H0z"/><path class="chrome" d="M188 0h933v73H188z"/><path class="rule" d="M188 0v620M188 73h933"/><rect class="ghost" x="16" y="20" width="92" height="16" rx="4"/><rect class="ghost" x="16" y="52" width="156" height="30" rx="5"/><rect class="ghost" x="22" y="101" width="16" height="16" rx="4"/><text class="land" x="46" y="115">首页</text><rect class="ghost" x="22" y="145" width="16" height="16" rx="4"/><text class="land" x="46" y="159">消息</text><rect class="ghost" x="22" y="189" width="16" height="16" rx="4"/><text class="land" x="46" y="203">文档</text><rect class="anchor" x="12" y="224" width="164" height="34" rx="6"/><rect class="ghost" x="22" y="233" width="16" height="16" rx="4"/><text class="mark" x="46" y="247">审批</text><rect class="ghost" x="22" y="277" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="281" width="80" height="8" rx="3"/><rect class="ghost" x="22" y="321" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="325" width="97" height="8" rx="3"/><rect class="ghost" x="22" y="365" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="369" width="70" height="8" rx="3"/><rect class="ghost" x="22" y="409" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="413" width="87" height="8" rx="3"/><rect class="ghost" x="18" y="568" width="28" height="28" rx="14"/><text class="mark" x="212" y="50">发起申请</text><rect class="tabline" x="212" y="68" width="76" height="3" rx="1"/><text class="land" x="336" y="50">审批中心</text><rect class="ghost" x="1020" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1052" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1084" y="26" width="22" height="22" rx="11"/><rect x="12" y="224" width="164" height="34" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><rect x="202" y="20" width="112" height="44" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><path d="M176 241h18V42h8" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M258 64v26h150v270h30" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><rect class="card" x="212" y="112" width="174" height="56" rx="6"/><rect class="card" x="436" y="112" width="204" height="56" rx="6"/><rect class="card" x="654" y="112" width="204" height="56" rx="6"/><rect class="card" x="872" y="112" width="204" height="56" rx="6"/><rect class="card" x="212" y="210" width="171" height="368" rx="6"/><rect class="ghost" x="236" y="248" width="96" height="9" rx="5"/><rect class="ghost" x="236" y="290" width="84" height="9" rx="5"/><rect class="ghost" x="236" y="332" width="108" height="9" rx="5"/><rect class="ghost" x="236" y="374" width="76" height="9" rx="5"/><rect class="ghost" x="236" y="416" width="92" height="9" rx="5"/><rect class="place-surface" x="440" y="268" width="160" height="34" rx="0"/><text class="mark" style="font-size:18px" x="454" y="292">财务</text><rect class="active" x="440" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="348" width="24" height="24" rx="5"/><text class="target" x="486" y="355" style="font-size:15px">日本电车交通费报销<tspan x="486" y="377" style="font-size:13px;font-weight:400">因公单次电车费</tspan></text><path class="pointer" transform="translate(646 376) scale(1)" d="M0 0l26 12-11 4-6 11z"/><rect class="card" x="686" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="348" width="24" height="24" rx="5"/><text class="land" x="732" y="355" style="font-size:15px">个人垫付<tspan x="732" y="377" style="font-size:13px;font-weight:400">自己先付钱</tspan></text><rect class="card" x="440" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="440" width="24" height="24" rx="5"/><text class="land" x="486" y="447" style="font-size:15px">公司费用<tspan x="486" y="469" style="font-size:13px;font-weight:400">信用卡／备用金</tspan></text><rect class="card" x="686" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="440" width="24" height="24" rx="5"/><text class="land" x="732" y="447" style="font-size:15px">采购申请<tspan x="732" y="469" style="font-size:13px;font-weight:400">办公与活动用品</tspan></text><g><circle cx="172" cy="224" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="172" y="230" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">1</text></g><g><circle cx="314" cy="22" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="314" y="28" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">2</text></g><g><circle cx="440" cy="326" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="440" y="332" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">3</text></g></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure>
+<article id="entry" data-guide-chapter="02" tabindex="-1" aria-labelledby="guide-ch-1"><h2 id="guide-ch-1"><span class="ordinal" aria-hidden="true">02</span><span><span class="l-zh">找到 Lark 入口</span><span class="l-ja">Larkで申請フォームを開く</span></span></h2>
+<p><span class="l-zh">正式开放后，在 Lark 依次打开「审批 → 发起申请 → 财务 → 日本电车交通费报销」。当前如仅在「实验区」内测，请勿提交真实报销；找不到入口请联系财务。</span><span class="l-ja">正式公開後、Larkの「承認 → 申請を作成 → 経理（财务） → 日本电车交通费报销」から開きます。現在「テスト用カテゴリ（实验区）」でのテスト公開中であれば、実際の精算は提出しないでください。フォームが見当たらない場合は経理へご連絡ください。</span></p>
+<figure class="operation visual-plate" data-window="transit-entry-all"><figcaption><span class="l-zh">一图找入口：① 审批 → ② 发起申请 → ③ 日本电车交通费报销（位置示意）</span><span class="l-ja">1枚でわかる入口：① 承認 → ② 申請を作成 → ③ 日本电车交通费报销（画面イメージ）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：一图找入口（审批 → 发起申请 → 财务）" data-aria-ja="拡大：入口の開き方（承認 → 申請を作成 → 経理）"><svg class="live-window l-zh" viewBox="0 0 1121 620" aria-hidden="true" focusable="false"><desc>一图找入口：在 Lark 点击左侧栏审批，点顶部发起申请，在财务分组点击日本电车交通费报销。</desc><defs><clipPath id="transit-entry-all-clip"><rect x=".5" y=".5" width="1120" height="619" rx="7"/></clipPath></defs><rect class="window" x="0.5" y="0.5" width="1120" height="619" rx="7"/><g clip-path="url(#transit-entry-all-clip)"><path class="left" d="M0 0h188v620H0z"/><path class="chrome" d="M188 0h933v73H188z"/><path class="rule" d="M188 0v620M188 73h933"/><rect class="ghost" x="16" y="20" width="92" height="16" rx="4"/><rect class="ghost" x="16" y="52" width="156" height="30" rx="5"/><rect class="ghost" x="22" y="101" width="16" height="16" rx="4"/><text class="land" x="46" y="115">首页</text><rect class="ghost" x="22" y="145" width="16" height="16" rx="4"/><text class="land" x="46" y="159">消息</text><rect class="ghost" x="22" y="189" width="16" height="16" rx="4"/><text class="land" x="46" y="203">文档</text><rect class="anchor" x="12" y="224" width="164" height="34" rx="6"/><rect class="ghost" x="22" y="233" width="16" height="16" rx="4"/><text class="mark" x="46" y="247">审批</text><rect class="ghost" x="22" y="277" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="281" width="80" height="8" rx="3"/><rect class="ghost" x="22" y="321" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="325" width="97" height="8" rx="3"/><rect class="ghost" x="22" y="365" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="369" width="70" height="8" rx="3"/><rect class="ghost" x="22" y="409" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="413" width="87" height="8" rx="3"/><rect class="ghost" x="18" y="568" width="28" height="28" rx="14"/><text class="mark" x="212" y="50">发起申请</text><rect class="tabline" x="212" y="68" width="76" height="3" rx="1"/><text class="land" x="348" y="50">审批中心</text><rect class="ghost" x="1020" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1052" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1084" y="26" width="22" height="22" rx="11"/><rect x="12" y="224" width="164" height="34" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><rect x="202" y="20" width="112" height="44" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><path d="M176 241h18V42h8" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M258 64v26h150v270h30" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><rect class="card" x="212" y="112" width="174" height="56" rx="6"/><rect class="card" x="436" y="112" width="204" height="56" rx="6"/><rect class="card" x="654" y="112" width="204" height="56" rx="6"/><rect class="card" x="872" y="112" width="204" height="56" rx="6"/><rect class="card" x="212" y="210" width="171" height="368" rx="6"/><rect class="ghost" x="236" y="248" width="96" height="9" rx="5"/><rect class="ghost" x="236" y="290" width="84" height="9" rx="5"/><rect class="ghost" x="236" y="332" width="108" height="9" rx="5"/><rect class="ghost" x="236" y="374" width="76" height="9" rx="5"/><rect class="ghost" x="236" y="416" width="92" height="9" rx="5"/><rect class="place-surface" x="440" y="268" width="180" height="34" rx="0"/><text class="mark" style="font-size:18px" x="454" y="292">财务</text><rect class="active" x="440" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="348" width="24" height="24" rx="5"/><text class="target" x="486" y="355" style="font-size:15px">日本电车交通费报销<tspan x="486" y="377" style="font-size:13px;font-weight:400">因公单次电车费</tspan></text><path class="pointer" transform="translate(646 376) scale(1)" d="M0 0l26 12-11 4-6 11z"/><rect class="card" x="686" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="348" width="24" height="24" rx="5"/><text class="land" x="732" y="355" style="font-size:15px">个人垫付<tspan x="732" y="377" style="font-size:13px;font-weight:400">自己先付钱</tspan></text><rect class="card" x="440" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="440" width="24" height="24" rx="5"/><text class="land" x="486" y="447" style="font-size:15px">公司费用<tspan x="486" y="469" style="font-size:13px;font-weight:400">信用卡／备用金</tspan></text><rect class="card" x="686" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="440" width="24" height="24" rx="5"/><text class="land" x="732" y="447" style="font-size:15px">采购申请<tspan x="732" y="469" style="font-size:13px;font-weight:400">办公与活动用品</tspan></text><g><circle cx="172" cy="224" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="172" y="230" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">1</text></g><g><circle cx="314" cy="22" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="314" y="28" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">2</text></g><g><circle cx="440" cy="326" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="440" y="332" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">3</text></g></g></svg><svg class="live-window l-ja" viewBox="0 0 1121 620" aria-hidden="true" focusable="false"><desc>入口の開き方：Lark左メニュー「承認」→ 上部「申請を作成」→「経理（财务）」から「日本电车交通费报销」をクリック。</desc><defs><clipPath id="transit-entry-all-ja-clip"><rect x=".5" y=".5" width="1120" height="619" rx="7"/></clipPath></defs><rect class="window" x="0.5" y="0.5" width="1120" height="619" rx="7"/><g clip-path="url(#transit-entry-all-ja-clip)"><path class="left" d="M0 0h188v620H0z"/><path class="chrome" d="M188 0h933v73H188z"/><path class="rule" d="M188 0v620M188 73h933"/><rect class="ghost" x="16" y="20" width="92" height="16" rx="4"/><rect class="ghost" x="16" y="52" width="156" height="30" rx="5"/><rect class="ghost" x="22" y="101" width="16" height="16" rx="4"/><text class="land" x="46" y="115">ホーム</text><rect class="ghost" x="22" y="145" width="16" height="16" rx="4"/><text class="land" x="46" y="159">メッセージ</text><rect class="ghost" x="22" y="189" width="16" height="16" rx="4"/><text class="land" x="46" y="203">ドキュメント</text><rect class="anchor" x="12" y="224" width="164" height="34" rx="6"/><rect class="ghost" x="22" y="233" width="16" height="16" rx="4"/><text class="mark" x="46" y="247">承認</text><rect class="ghost" x="22" y="277" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="281" width="80" height="8" rx="3"/><rect class="ghost" x="22" y="321" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="325" width="97" height="8" rx="3"/><rect class="ghost" x="22" y="365" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="369" width="70" height="8" rx="3"/><rect class="ghost" x="22" y="409" width="16" height="16" rx="4"/><rect class="ghost" x="46" y="413" width="87" height="8" rx="3"/><rect class="ghost" x="18" y="568" width="28" height="28" rx="14"/><text class="mark" x="212" y="50">申請を作成</text><rect class="tabline" x="212" y="68" width="96" height="3" rx="1"/><text class="land" x="348" y="50">承認センター</text><rect class="ghost" x="1020" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1052" y="26" width="22" height="22" rx="11"/><rect class="ghost" x="1084" y="26" width="22" height="22" rx="11"/><rect x="12" y="224" width="164" height="34" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><rect x="202" y="20" width="124" height="44" rx="6" fill="none" stroke="#155247" stroke-width="2.5"/><path d="M176 241h18V42h8" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M258 64v26h150v270h30" fill="none" stroke="#155247" stroke-width="1.8" stroke-dasharray="5 4"/><rect class="card" x="212" y="112" width="174" height="56" rx="6"/><rect class="card" x="436" y="112" width="204" height="56" rx="6"/><rect class="card" x="654" y="112" width="204" height="56" rx="6"/><rect class="card" x="872" y="112" width="204" height="56" rx="6"/><rect class="card" x="212" y="210" width="171" height="368" rx="6"/><rect class="ghost" x="236" y="248" width="96" height="9" rx="5"/><rect class="ghost" x="236" y="290" width="84" height="9" rx="5"/><rect class="ghost" x="236" y="332" width="108" height="9" rx="5"/><rect class="ghost" x="236" y="374" width="76" height="9" rx="5"/><rect class="ghost" x="236" y="416" width="92" height="9" rx="5"/><rect class="place-surface" x="440" y="268" width="180" height="34" rx="0"/><text class="mark" style="font-size:18px" x="454" y="292">経理（财务）</text><rect class="active" x="440" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="348" width="24" height="24" rx="5"/><text class="target" x="486" y="355" style="font-size:15px">日本电车交通费报销<tspan x="486" y="377" style="font-size:13px;font-weight:400">業務の電車代精算</tspan></text><path class="pointer" transform="translate(646 376) scale(1)" d="M0 0l26 12-11 4-6 11z"/><rect class="card" x="686" y="324" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="348" width="24" height="24" rx="5"/><text class="land" x="732" y="355" style="font-size:15px">個人立替<tspan x="732" y="377" style="font-size:13px;font-weight:400">Lark：个人垫付</tspan></text><rect class="card" x="440" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="452" y="440" width="24" height="24" rx="5"/><text class="land" x="486" y="447" style="font-size:15px">会社経費<tspan x="486" y="469" style="font-size:13px;font-weight:400">Lark：公司费用</tspan></text><rect class="card" x="686" y="416" width="230" height="72" rx="6"/><rect class="ghost" x="698" y="440" width="24" height="24" rx="5"/><text class="land" x="732" y="447" style="font-size:15px">購買申請<tspan x="732" y="469" style="font-size:13px;font-weight:400">Lark：采购申请</tspan></text><g><circle cx="172" cy="224" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="172" y="230" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">1</text></g><g><circle cx="326" cy="22" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="326" y="28" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">2</text></g><g><circle cx="440" cy="326" r="15" fill="#155247" stroke="#ffffff" stroke-width="2"/><text x="440" y="332" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#ffffff">3</text></g></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure>
 </article>
-<article id="form" data-guide-chapter="03" tabindex="-1" aria-labelledby="guide-ch-2"><h2 id="guide-ch-2"><span class="ordinal" aria-hidden="true">03</span><span>填表与准备凭证</span></h2>
-<p>未经出行安排人同意或指派，不要提交；找不到实际安排人请联系财务，别选他人代替。</p>
-<figure class="operation" data-window="transit-form"><figcaption><span>填完 ①–④ 项；出现「出行安排人审批」时选 1 人，再点提交（位置示意）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：填表示意图（①–⑤ 项与提交）"><svg class="live-window wide" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>填表示意图：依次填写出行日期、事由与路线、日元车费（固定 JPY）、上传领收书或交通卡明细，页面出现出行安排人审批栏时单选安排人，最后点击提交。</desc><defs><clipPath id="transit-form-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-form-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">首页</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">消息</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">文档</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">审批</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="mark" x="316" y="82">发起申请</text><rect class="tabline" x="316" y="102" width="152" height="6" rx="2"/><text class="plain" x="552" y="82">审批中心</text><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><rect class="paper" x="660" y="146" width="1348" height="1336" rx="0"/><text class="head" x="704" y="224">日本电车交通费报销</text><text class="mute" x="704" y="274">仅报经安排人同意的因公电车费 · 按趟提交</text><g class="badge"><circle cx="616" cy="348" r="38"/><text x="616" y="364" text-anchor="middle">1</text></g><text class="plain" x="704" y="358">出行日期 *</text><rect class="field" x="704" y="380" width="1260" height="68" rx="8"/><text class="mark" x="728" y="426">2026-12-02</text><path class="chev" d="M1908 406l14 14 14-14"/><g class="badge"><circle cx="616" cy="514" r="38"/><text x="616" y="530" text-anchor="middle">2</text></g><text class="plain" x="704" y="524">出行事由与路线 *</text><rect class="field" x="704" y="546" width="1260" height="88" rx="8"/><text class="mark" x="728" y="602">拜访客户，新宿 → 渋谷往返</text><g class="badge"><circle cx="616" cy="700" r="38"/><text x="616" y="716" text-anchor="middle">3</text></g><text class="plain" x="704" y="710">车费金额（日元）*</text><rect class="field" x="704" y="732" width="960" height="68" rx="8"/><text class="mark" x="728" y="778">340</text><rect class="sel" x="1684" y="732" width="280" height="68" rx="8"/><text class="plain" x="1748" y="778">JPY-日元</text><g class="badge"><circle cx="616" cy="866" r="38"/><text x="616" y="882" text-anchor="middle">4</text></g><text class="plain" x="704" y="876">车票领收书或明细 *</text><rect class="field" x="704" y="898" width="276" height="68" rx="8"/><rect class="ghost" x="728" y="920" width="24" height="24" rx="4"/><text class="plain" x="766" y="945">上传附件</text><text class="mute" x="1012" y="944">支持多张照片或 PDF</text><g class="badge"><circle cx="616" cy="1034" r="38"/><text x="616" y="1050" text-anchor="middle">5</text></g><text class="plain" x="704" y="1044">出行安排人审批（如页面出现）</text><rect x="704" y="1066" width="1260" height="74" rx="8" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="2"/><text class="mark" x="728" y="1115">＋ 选择同意安排本次出行的人</text><path class="rule" d="M660 1240h1348"/><rect class="active" x="696" y="1286" width="210" height="84" rx="8"/><text class="mark" x="748" y="1342">提交</text><rect class="field" x="926" y="1294" width="174" height="68" rx="8"/><text class="plain" x="968" y="1342">取消</text><path class="pointer" transform="translate(874 1378) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure>
-<table class="fill" id="field-guide"><thead><tr><th scope="col">序号</th><th scope="col">字段</th><th scope="col">怎么填</th></tr></thead><tbody>
-<tr><td class="num"><span class="step-no" aria-hidden="true">1</span></td><th scope="row" class="field">出行日期</th><td>默认当天；确认可补提时改回实际乘车日期。</td></tr>
-<tr><td class="num"><span class="step-no" aria-hidden="true">2</span></td><th scope="row" class="field">出行事由与路线</th><td>写明因公原因与起止站（往返合并 1 笔，注明「往返」）。</td></tr>
-<tr><td class="num"><span class="step-no" aria-hidden="true">3</span></td><th scope="row" class="field">车费金额（日元）</th><td>只填本次因公电车实际扣费（币种固定 JPY）。</td></tr>
-<tr><td class="num"><span class="step-no" aria-hidden="true">4</span></td><th scope="row" class="field">车票领收书或明细</th><td>传车票领收书照片／PDF，或交通卡当日明细（券売機「履歴印字」或 App 截图）。</td></tr>
-<tr><td class="num"><span class="step-no" aria-hidden="true">5</span></td><th scope="row" class="field">出行安排人审批</th><td>出现此栏时单选同意安排本次出行的人；没出现直接提交。</td></tr>
+<article id="form" data-guide-chapter="03" tabindex="-1" aria-labelledby="guide-ch-2"><h2 id="guide-ch-2"><span class="ordinal" aria-hidden="true">03</span><span><span class="l-zh">填表与准备凭证</span><span class="l-ja">入力手順と領収書・履歴の準備</span></span></h2>
+<p><span class="l-zh">未经出行安排人同意或指派，不要提交；找不到实际安排人请联系财务，别选他人代替。</span><span class="l-ja">外出依頼者の依頼・許可がない移動は申請しないでください。外出を依頼した方が一覧にない場合は、ほかの方を選ばず経理へご相談ください。</span></p>
+<figure class="operation visual-plate" data-window="transit-form"><figcaption><span class="l-zh">填完 ①–④ 项；出现「出行安排人审批」时选 1 人，再点提交（位置示意）</span><span class="l-ja">①〜④を入力し、「外出依頼者（出行安排人审批）」欄が表示されたら1名を選んで提出（画面イメージ）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：填表示意图（①–⑤ 项与提交）" data-aria-ja="拡大：フォーム入力画面（①〜⑤と提出）"><svg class="live-window wide l-zh" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>填表示意图：依次填写出行日期、事由与路线、日元车费（固定 JPY）、上传领收书或交通卡明细，页面出现出行安排人审批栏时单选安排人，最后点击提交。</desc><defs><clipPath id="transit-form-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-form-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">首页</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">消息</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">文档</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">审批</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="mark" x="316" y="82">发起申请</text><rect class="tabline" x="316" y="102" width="152" height="6" rx="2"/><text class="plain" x="552" y="82">审批中心</text><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><rect class="paper" x="660" y="146" width="1348" height="1336" rx="0"/><text class="head" x="704" y="224">日本电车交通费报销</text><text class="mute" x="704" y="274">仅报经安排人同意的因公电车费 · 按趟提交</text><g class="badge"><circle cx="616" cy="348" r="38"/><text x="616" y="364" text-anchor="middle">1</text></g><text class="plain" x="704" y="358">出行日期 *</text><rect class="field" x="704" y="380" width="1260" height="68" rx="8"/><text class="mark" x="728" y="426">2026-12-02</text><path class="chev" d="M1908 406l14 14 14-14"/><g class="badge"><circle cx="616" cy="514" r="38"/><text x="616" y="530" text-anchor="middle">2</text></g><text class="plain" x="704" y="524">出行事由与路线 *</text><rect class="field" x="704" y="546" width="1260" height="88" rx="8"/><text class="mark" x="728" y="602">拜访客户，新宿 → 渋谷往返</text><g class="badge"><circle cx="616" cy="700" r="38"/><text x="616" y="716" text-anchor="middle">3</text></g><text class="plain" x="704" y="710">车费金额（日元）*</text><rect class="field" x="704" y="732" width="960" height="68" rx="8"/><text class="mark" x="728" y="778">340</text><rect class="sel" x="1684" y="732" width="280" height="68" rx="8"/><text class="plain" x="1724" y="778">JPY-日元</text><g class="badge"><circle cx="616" cy="866" r="38"/><text x="616" y="882" text-anchor="middle">4</text></g><text class="plain" x="704" y="876">车票领收书或明细 *</text><rect class="field" x="704" y="898" width="276" height="68" rx="8"/><rect class="ghost" x="728" y="920" width="24" height="24" rx="4"/><text class="plain" x="766" y="945">上传附件</text><text class="mute" x="1012" y="944">支持多张照片或 PDF</text><g class="badge"><circle cx="616" cy="1034" r="38"/><text x="616" y="1050" text-anchor="middle">5</text></g><text class="plain" x="704" y="1044">出行安排人审批（如页面出现）</text><rect x="704" y="1066" width="1260" height="74" rx="8" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="2"/><text class="mark" x="728" y="1115">＋ 选择同意安排本次出行的人</text><path class="rule" d="M660 1240h1348"/><rect class="active" x="696" y="1286" width="210" height="84" rx="8"/><text class="mark" x="748" y="1342">提交</text><rect class="field" x="926" y="1294" width="174" height="68" rx="8"/><text class="plain" x="956" y="1342">取消</text><path class="pointer" transform="translate(874 1378) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><svg class="live-window wide l-ja" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>入力画面のイメージ：乗車日、外出の目的・経路、電車代（JPY）、きっぷ領収書またはIC履歴を添付し、外出依頼者欄が表示されたら1名を選んで提出します。</desc><defs><clipPath id="transit-form-ja-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-form-ja-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">ホーム</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">メッセージ</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">ドキュメント</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">承認</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="mark" x="316" y="82">申請を作成</text><rect class="tabline" x="316" y="102" width="152" height="6" rx="2"/><text class="plain" x="552" y="82">承認センター</text><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><rect class="paper" x="660" y="146" width="1348" height="1336" rx="0"/><text class="head" x="704" y="224">電車代の精算（日本电车交通费报销）</text><text class="mute" x="704" y="274">依頼・許可を受けた業務上の電車代のみ・1回の外出につき1件</text><g class="badge"><circle cx="616" cy="348" r="38"/><text x="616" y="364" text-anchor="middle">1</text></g><text class="plain" x="704" y="358">乗車日（出行日期）*</text><rect class="field" x="704" y="380" width="1260" height="68" rx="8"/><text class="mark" x="728" y="426">2026-12-02</text><path class="chev" d="M1908 406l14 14 14-14"/><g class="badge"><circle cx="616" cy="514" r="38"/><text x="616" y="530" text-anchor="middle">2</text></g><text class="plain" x="704" y="524">外出の目的・経路（出行事由与路线）*</text><rect class="field" x="704" y="546" width="1260" height="88" rx="8"/><text class="mark" x="728" y="602">顧客訪問、新宿 → 渋谷（往復）</text><g class="badge"><circle cx="616" cy="700" r="38"/><text x="616" y="716" text-anchor="middle">3</text></g><text class="plain" x="704" y="710">電車代（车费金额（日元））*</text><rect class="field" x="704" y="732" width="960" height="68" rx="8"/><text class="mark" x="728" y="778">340</text><rect class="sel" x="1684" y="732" width="280" height="68" rx="8"/><text class="plain" x="1724" y="778">JPY 日本円</text><g class="badge"><circle cx="616" cy="866" r="38"/><text x="616" y="882" text-anchor="middle">4</text></g><text class="plain" x="704" y="876">きっぷの領収書・利用履歴（车票领收书或明细）*</text><rect class="field" x="704" y="898" width="316" height="68" rx="8"/><rect class="ghost" x="728" y="920" width="24" height="24" rx="4"/><text class="plain" x="766" y="945">ファイル添付</text><text class="mute" x="1048" y="944">写真（複数可）またはPDFに対応</text><g class="badge"><circle cx="616" cy="1034" r="38"/><text x="616" y="1050" text-anchor="middle">5</text></g><text class="plain" x="704" y="1044">外出依頼者（出行安排人审批）※表示された場合</text><rect x="704" y="1066" width="1260" height="74" rx="8" fill="#f1e3bb" stroke="#b6b5a8" stroke-width="2"/><text class="mark" x="728" y="1115">＋ 今回の外出を依頼・許可した1名を選択</text><path class="rule" d="M660 1240h1348"/><rect class="active" x="696" y="1286" width="210" height="84" rx="8"/><text class="mark" x="748" y="1342">提出</text><rect class="field" x="926" y="1294" width="236" height="68" rx="8"/><text class="plain" x="956" y="1342">キャンセル</text><path class="pointer" transform="translate(874 1378) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure>
+<table class="fill" id="field-guide"><thead><tr><th scope="col"><span class="l-zh">序号</span><span class="l-ja">番号</span></th><th scope="col"><span class="l-zh">字段</span><span class="l-ja">項目（Lark表記）</span></th><th scope="col"><span class="l-zh">怎么填</span><span class="l-ja">入力内容</span></th></tr></thead><tbody>
+<tr><td class="num"><span class="step-no" aria-hidden="true">1</span></td><th scope="row" class="field"><span class="l-zh">出行日期</span><span class="l-ja">乗車日（出行日期）</span></th><td><span class="l-zh">默认当天；确认可补提时改回实际乘车日期。</span><span class="l-ja">初期値は当日です。当日中に申請する場合はそのままで構いません。後日申請時は実際の乗車日に変更してください。</span></td></tr>
+<tr><td class="num"><span class="step-no" aria-hidden="true">2</span></td><th scope="row" class="field"><span class="l-zh">出行事由与路线</span><span class="l-ja">外出の目的・経路（出行事由与路线）</span></th><td><span class="l-zh">写明因公原因与起止站（往返合并 1 笔，注明「往返」）。</span><span class="l-ja">訪問先・業務目的と出発駅・到着駅を記入します。同じ外出の往復は1件にまとめ、経路欄に「往復」と記入してください。</span></td></tr>
+<tr><td class="num"><span class="step-no" aria-hidden="true">3</span></td><th scope="row" class="field"><span class="l-zh">车费金额（日元）</span><span class="l-ja">電車代（车费金额（日元））</span></th><td><span class="l-zh">只填本次因公电车实际扣费（币种固定 JPY）。</span><span class="l-ja">日本円（JPY）で業務上の電車運賃のみ入力します。交通系ICカードのチャージ額やコンビニ等での買い物は含めません。</span></td></tr>
+<tr><td class="num"><span class="step-no" aria-hidden="true">4</span></td><th scope="row" class="field"><span class="l-zh">车票领收书或明细</span><span class="l-ja">きっぷの領収書・利用履歴（车票领收书或明细）</span></th><td><span class="l-zh">传车票领收书照片／PDF，或交通卡当日明细（券売機「履歴印字」或 App 截图）。</span><span class="l-ja">きっぷの領収書は写真またはPDF、交通系ICカードは当日の利用履歴（券売機の「履歴印字」またはアプリの画面）を添付してください。日付と金額（円）が鮮明に読める状態で撮影します。</span></td></tr>
+<tr><td class="num"><span class="step-no" aria-hidden="true">5</span></td><th scope="row" class="field"><span class="l-zh">出行安排人审批</span><span class="l-ja">外出依頼者（出行安排人审批）</span></th><td><span class="l-zh">出现此栏时单选同意安排本次出行的人；没出现直接提交。</span><span class="l-ja">選択欄が表示された場合のみ、今回の外出を依頼・承認した1名を選択します。欄が表示されない場合はそのまま提出してください。</span></td></tr>
 </tbody></table>
 <div class="visual-stack">
-<section id="receipt-plate"><figure class="operation visual-plate" data-window="transit-receipt-guide"><figcaption>凭证图解 A：车票领收书拍清日期与日元金额（示例示意）</figcaption><button class="art" type="button" data-enlarge aria-label="放大：凭证图解 A：车票领收书示例"><svg class="diagram-plate" viewBox="0 0 1120 486" aria-hidden="true" focusable="false">
+<section id="receipt-plate"><figure class="operation visual-plate" data-window="transit-receipt-guide"><figcaption><span class="l-zh">凭证图解 A：车票领收书拍清日期与日元金额（示例示意）</span><span class="l-ja">添付の見本 A：きっぷの領収書は「日付」と「金額（円）」を鮮明に撮影（イメージ）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：凭证图解 A：车票领收书示例" data-aria-ja="拡大：添付の見本 A：きっぷ領収書の撮影例"><svg class="diagram-plate l-zh" viewBox="0 0 1120 486" aria-hidden="true" focusable="false">
   <desc>车票领收书拍照示意图：拍清乘车日期、日元金额与完整票面，支持手机拍照或 PDF，往返多张可同框拍清或一并上传</desc>
   <rect x="0" y="0" width="1120" height="486" fill="#faf7ef"/>
-
-  <!-- Left: Ticket machine receipt schematic -->
   <rect x="32" y="20" width="502" height="444" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
   <text x="283" y="76" text-anchor="middle" fill="#181b18" font-size="30" font-weight="700" letter-spacing="10">領 収 書</text>
   <text x="283" y="110" text-anchor="middle" fill="#4b504b" font-size="18">○○鉄道　新宿駅 券売機</text>
   <line x1="64" y1="130" x2="502" y2="130" stroke="#d0ccc3" stroke-dasharray="6 5"/>
-
-  <!-- Date highlight -->
   <rect x="64" y="150" width="260" height="46" fill="#e7f0e7" stroke="#155247" stroke-width="1.5"/>
   <text x="80" y="181" fill="#181b18" font-size="22" font-weight="700">2026年 12月 02日</text>
-
-  <!-- Route -->
   <text x="70" y="240" fill="#4b504b" font-size="20">品目：乗車券（新宿 → 渋谷 往復）</text>
-
-  <!-- Amount highlight -->
   <rect x="64" y="268" width="438" height="76" fill="#f1e3bb" stroke="#a6271b" stroke-width="2"/>
   <text x="86" y="315" fill="#181b18" font-size="24" font-weight="700">領収金額</text>
   <text x="478" y="318" text-anchor="end" fill="#a6271b" font-size="34" font-weight="700">¥ 340 -</text>
-
   <line x1="64" y1="376" x2="502" y2="376" stroke="#d0ccc3" stroke-dasharray="6 5"/>
   <text x="70" y="412" fill="#5a564d" font-size="17">上記正に領収いたしました</text>
   <text x="70" y="442" fill="#5a564d" font-size="16">発行番号：0123-4567</text>
-
-  <!-- Leader lines -->
   <line x1="324" y1="173" x2="598" y2="108" stroke="#155247" stroke-width="2"/>
   <line x1="502" y1="306" x2="598" y2="246" stroke="#a6271b" stroke-width="2"/>
   <line x1="534" y1="402" x2="598" y2="384" stroke="#6b685f" stroke-width="2"/>
-
-  <!-- Callouts -->
   <rect x="598" y="60" width="490" height="96" fill="#fffef8" stroke="#155247" stroke-width="1.5"/>
   <circle cx="636" cy="108" r="20" fill="#155247"/><text x="636" y="116" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">1</text>
   <text x="672" y="100" fill="#18574a" font-size="22" font-weight="700">日期要能看清</text>
   <text x="672" y="134" fill="#4b504b" font-size="19">与表单第 1 项「出行日期」一致</text>
-
   <rect x="598" y="198" width="490" height="96" fill="#fffef8" stroke="#a6271b" stroke-width="1.5"/>
   <circle cx="636" cy="246" r="20" fill="#a6271b"/><text x="636" y="254" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">2</text>
   <text x="672" y="238" fill="#a6271b" font-size="22" font-weight="700">日元金额要清楚</text>
   <text x="672" y="272" fill="#181b18" font-size="19">与表单第 3 项「车费金额」一致</text>
-
   <rect x="598" y="336" width="490" height="96" fill="#fffef8" stroke="#b6b5a8"/>
   <circle cx="636" cy="384" r="20" fill="#155247"/><text x="636" y="392" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">3</text>
   <text x="672" y="376" fill="#18574a" font-size="22" font-weight="700">整张拍全、不反光</text>
   <text x="672" y="410" fill="#4b504b" font-size="19">往返多张可同框拍清或一并上传</text>
-</svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure></section>
-<section id="ic-card-plate"><figure class="operation visual-plate" data-window="transit-ic-card-guide"><figcaption>凭证图解 B：交通卡明细只加电车扣费，跳过便利店与充值（示例示意）</figcaption><button class="art" type="button" data-enlarge aria-label="放大：凭证图解 B：交通卡明细核算示例"><svg class="diagram-plate" viewBox="0 0 1120 578" aria-hidden="true" focusable="false">
+</svg><svg class="diagram-plate l-ja" viewBox="0 0 1120 486" aria-hidden="true" focusable="false">
+  <desc>きっぷの領収書の撮影例：日付・金額（円）・全体が鮮明に読めるように撮影してください。往復で複数枚ある場合はまとめて撮影または複数添付できます。</desc>
+  <rect x="0" y="0" width="1120" height="486" fill="#faf7ef"/>
+  <rect x="32" y="20" width="502" height="444" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
+  <text x="283" y="76" text-anchor="middle" fill="#181b18" font-size="30" font-weight="700" letter-spacing="10">領 収 書</text>
+  <text x="283" y="110" text-anchor="middle" fill="#4b504b" font-size="18">○○鉄道　新宿駅 券売機</text>
+  <line x1="64" y1="130" x2="502" y2="130" stroke="#d0ccc3" stroke-dasharray="6 5"/>
+  <rect x="64" y="150" width="260" height="46" fill="#e7f0e7" stroke="#155247" stroke-width="1.5"/>
+  <text x="80" y="181" fill="#181b18" font-size="22" font-weight="700">2026年 12月 02日</text>
+  <text x="70" y="240" fill="#4b504b" font-size="20">品目：乗車券（新宿 → 渋谷 往復）</text>
+  <rect x="64" y="268" width="438" height="76" fill="#f1e3bb" stroke="#a6271b" stroke-width="2"/>
+  <text x="86" y="315" fill="#181b18" font-size="24" font-weight="700">領収金額</text>
+  <text x="478" y="318" text-anchor="end" fill="#a6271b" font-size="34" font-weight="700">¥ 340 -</text>
+  <line x1="64" y1="376" x2="502" y2="376" stroke="#d0ccc3" stroke-dasharray="6 5"/>
+  <text x="70" y="412" fill="#5a564d" font-size="17">上記正に領収いたしました</text>
+  <text x="70" y="442" fill="#5a564d" font-size="16">発行番号：0123-4567</text>
+  <line x1="324" y1="173" x2="598" y2="108" stroke="#155247" stroke-width="2"/>
+  <line x1="502" y1="306" x2="598" y2="246" stroke="#a6271b" stroke-width="2"/>
+  <line x1="534" y1="402" x2="598" y2="384" stroke="#6b685f" stroke-width="2"/>
+  <rect x="598" y="60" width="490" height="96" fill="#fffef8" stroke="#155247" stroke-width="1.5"/>
+  <circle cx="636" cy="108" r="20" fill="#155247"/><text x="636" y="116" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">1</text>
+  <text x="672" y="100" fill="#18574a" font-size="21" font-weight="700">日付がはっきり読めること</text>
+  <text x="672" y="134" fill="#4b504b" font-size="17.5">フォーム①「乗車日」と一致していること</text>
+  <rect x="598" y="198" width="490" height="96" fill="#fffef8" stroke="#a6271b" stroke-width="1.5"/>
+  <circle cx="636" cy="246" r="20" fill="#a6271b"/><text x="636" y="254" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">2</text>
+  <text x="672" y="238" fill="#a6271b" font-size="21" font-weight="700">金額（円）が鮮明であること</text>
+  <text x="672" y="272" fill="#181b18" font-size="17.5">フォーム③「電車代」と一致していること</text>
+  <rect x="598" y="336" width="490" height="96" fill="#fffef8" stroke="#b6b5a8"/>
+  <circle cx="636" cy="384" r="20" fill="#155247"/><text x="636" y="392" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">3</text>
+  <text x="672" y="376" fill="#18574a" font-size="21" font-weight="700">全体が切れず・反射しないこと</text>
+  <text x="672" y="410" fill="#4b504b" font-size="17">往復で複数枚ある場合は並べて撮影か複数添付</text>
+</svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure></section>
+<section id="ic-card-plate"><figure class="operation visual-plate" data-window="transit-ic-card-guide"><figcaption><span class="l-zh">凭证图解 B：交通卡明细只加电车扣费，跳过便利店与充值（示例示意）</span><span class="l-ja">添付の見本 B：交通系ICカード履歴は電車運賃のみ合計、買い物・チャージ分は除く（イメージ）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：凭证图解 B：交通卡明细核算示例" data-aria-ja="拡大：添付の見本 B：ICカード利用履歴の集計例"><svg class="diagram-plate l-zh" viewBox="0 0 1120 578" aria-hidden="true" focusable="false">
   <desc>交通卡明细核算示意图：只加因公电车扣费（示例 170 加 170 等于 340 日元），排除便利店物贩与充值金额；券卖机履历印字拍照或 App 截图均可</desc>
   <rect x="0" y="0" width="1120" height="578" fill="#faf7ef"/>
-
-  <!-- Left: IC history schematic -->
   <rect x="24" y="20" width="576" height="538" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
   <rect x="25" y="21" width="574" height="56" fill="#eeece6"/>
   <text x="48" y="58" fill="#181b18" font-size="23" font-weight="700">交通卡利用履歴（当日明细）</text>
   <text x="576" y="57" text-anchor="end" fill="#4b504b" font-size="18">12/02</text>
   <line x1="25" y1="77" x2="599" y2="77" stroke="#d0ccc3"/>
-
-  <!-- Row 1: Eligible train -->
   <rect x="44" y="96" width="536" height="82" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
   <text x="62" y="131" fill="#181b18" font-size="21" font-weight="700">12/02　入 新宿 → 出 渋谷</text>
   <path d="M62 153.5l4.9 4.9 10.1-10.1" fill="none" stroke="#155247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="84" y="162" fill="#155247" font-size="17" font-weight="700">因公电车（计入）</text>
   <text x="562" y="146" text-anchor="end" fill="#155247" font-size="25" font-weight="700">-170 円</text>
-
-  <!-- Row 2: Eligible train -->
   <rect x="44" y="192" width="536" height="82" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
   <text x="62" y="227" fill="#181b18" font-size="21" font-weight="700">12/02　入 渋谷 → 出 新宿</text>
   <path d="M62 249.5l4.9 4.9 10.1-10.1" fill="none" stroke="#155247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="84" y="258" fill="#155247" font-size="17" font-weight="700">因公电车（计入）</text>
   <text x="562" y="242" text-anchor="end" fill="#155247" font-size="25" font-weight="700">-170 円</text>
-
-  <!-- Row 3: Excluded convenience store -->
   <rect x="44" y="290" width="536" height="78" fill="#f5f3ec" stroke="#d0ccc3"/>
   <text x="62" y="325" fill="#5a564d" font-size="20" text-decoration="line-through">12/02　物販（便利店消费）</text>
   <path d="M62 340l11.6 11.6M73.6 340l-11.6 11.6" fill="none" stroke="#a6271b" stroke-width="1.9" stroke-linecap="round"/>
   <text x="82" y="354" fill="#a6271b" font-size="17">非电车消费（不计）</text>
   <text x="562" y="335" text-anchor="end" fill="#5a564d" font-size="22" text-decoration="line-through">-420 円</text>
-
-  <!-- Row 4: Excluded recharge -->
   <rect x="44" y="382" width="536" height="78" fill="#f5f3ec" stroke="#d0ccc3"/>
   <text x="62" y="417" fill="#5a564d" font-size="20" text-decoration="line-through">12/02　チャージ（充值）</text>
   <path d="M62 432l11.6 11.6M73.6 432l-11.6 11.6" fill="none" stroke="#a6271b" stroke-width="1.9" stroke-linecap="round"/>
   <text x="82" y="446" fill="#a6271b" font-size="17">卡内充值（不计）</text>
   <text x="562" y="427" text-anchor="end" fill="#5a564d" font-size="22" text-decoration="line-through">+3,000 円</text>
-
-  <!-- Balance warning footer -->
   <rect x="44" y="478" width="536" height="58" fill="#faf7ef" stroke="#b6b5a8"/>
   <text x="62" y="514" fill="#4b504b" font-size="19">卡内余额：4,280 円（注意：余额不是车费）</text>
-
-  <!-- Clean right-edge brackets tying Row 1+2 and Row 3+4 to right-hand callouts -->
   <path d="M580 137h34v96h-34M614 185h34" fill="none" stroke="#155247" stroke-width="2.5"/>
   <rect x="648" y="96" width="448" height="178" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
   <path d="M672 129.5l6.2 6.2 12.8-12.8" fill="none" stroke="#155247" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="702" y="137" fill="#155247" font-size="23" font-weight="700">只加本次因公电车扣费</text>
   <text x="672" y="196" fill="#181b18" font-size="34" font-weight="700">170 + 170 = 340</text>
   <text x="672" y="246" fill="#155247" font-size="21" font-weight="700">表单第 3 项填写：340 日元</text>
-
   <path d="M580 329h34v92h-34M614 375h34" fill="none" stroke="#a6271b" stroke-width="2.5"/>
   <rect x="648" y="290" width="448" height="170" fill="#fffef8" stroke="#b6b5a8" stroke-width="1.5"/>
   <path d="M672 316l15.1 15.1M687.1 316l-15.1 15.1" fill="none" stroke="#a6271b" stroke-width="2.5" stroke-linecap="round"/>
   <text x="700" y="332" fill="#a6271b" font-size="23" font-weight="700">跳过这两类扣费</text>
   <text x="672" y="380" fill="#181b18" font-size="20">• 便利店、自动售货机等「物販」</text>
   <text x="672" y="420" fill="#181b18" font-size="20">• 充值记录「チャージ」与卡内余额</text>
-
-  <!-- Generously padded centered footer text (zero right-border crowding!) -->
   <rect x="648" y="478" width="448" height="58" fill="#f1e3bb" stroke="#b6b5a8"/>
   <text x="872" y="514" text-anchor="middle" fill="#181b18" font-size="18" font-weight="700">券売機「履歴印字」或 App 截图均可</text>
-</svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure></section>
+</svg><svg class="diagram-plate l-ja" viewBox="0 0 1120 578" aria-hidden="true" focusable="false">
+  <desc>交通系ICカード利用履歴の集計例：業務上の電車運賃のみ合計（例：170円＋170円＝340円）し、コンビニ等の買い物（物販）やチャージ分は除外します。券売機の履歴印字またはアプリ画面を添付できます。</desc>
+  <rect x="0" y="0" width="1120" height="578" fill="#faf7ef"/>
+  <rect x="24" y="20" width="576" height="538" fill="#ffffff" stroke="#b6b5a8" stroke-width="1.5"/>
+  <rect x="25" y="21" width="574" height="56" fill="#eeece6"/>
+  <text x="48" y="58" fill="#181b18" font-size="22" font-weight="700">交通系ICカード 利用履歴（当日分）</text>
+  <text x="576" y="57" text-anchor="end" fill="#4b504b" font-size="18">12/02</text>
+  <line x1="25" y1="77" x2="599" y2="77" stroke="#d0ccc3"/>
+  <rect x="44" y="96" width="536" height="82" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
+  <text x="62" y="131" fill="#181b18" font-size="21" font-weight="700">12/02　入 新宿 → 出 渋谷</text>
+  <path d="M62 153.5l4.9 4.9 10.1-10.1" fill="none" stroke="#155247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="162" fill="#155247" font-size="17" font-weight="700">業務の電車運賃（対象）</text>
+  <text x="562" y="146" text-anchor="end" fill="#155247" font-size="25" font-weight="700">-170円</text>
+  <rect x="44" y="192" width="536" height="82" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
+  <text x="62" y="227" fill="#181b18" font-size="21" font-weight="700">12/02　入 渋谷 → 出 新宿</text>
+  <path d="M62 249.5l4.9 4.9 10.1-10.1" fill="none" stroke="#155247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="258" fill="#155247" font-size="17" font-weight="700">業務の電車運賃（対象）</text>
+  <text x="562" y="242" text-anchor="end" fill="#155247" font-size="25" font-weight="700">-170円</text>
+  <rect x="44" y="290" width="536" height="78" fill="#f5f3ec" stroke="#d0ccc3"/>
+  <text x="62" y="325" fill="#5a564d" font-size="20" text-decoration="line-through">12/02　物販（コンビニ等での買い物）</text>
+  <path d="M62 340l11.6 11.6M73.6 340l-11.6 11.6" fill="none" stroke="#a6271b" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="82" y="354" fill="#a6271b" font-size="17">電車代以外（対象外）</text>
+  <text x="562" y="335" text-anchor="end" fill="#5a564d" font-size="22" text-decoration="line-through">-420円</text>
+  <rect x="44" y="382" width="536" height="78" fill="#f5f3ec" stroke="#d0ccc3"/>
+  <text x="62" y="417" fill="#5a564d" font-size="20" text-decoration="line-through">12/02　チャージ（入金）</text>
+  <path d="M62 432l11.6 11.6M73.6 432l-11.6 11.6" fill="none" stroke="#a6271b" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="82" y="446" fill="#a6271b" font-size="17">チャージ額（対象外）</text>
+  <text x="562" y="427" text-anchor="end" fill="#5a564d" font-size="22" text-decoration="line-through">+3,000円</text>
+  <rect x="44" y="478" width="536" height="58" fill="#faf7ef" stroke="#b6b5a8"/>
+  <text x="62" y="514" fill="#4b504b" font-size="18.5">カード残高：4,280円（※残高は運賃ではありません）</text>
+  <path d="M580 137h34v96h-34M614 185h34" fill="none" stroke="#155247" stroke-width="2.5"/>
+  <rect x="648" y="96" width="448" height="178" fill="#e7f0e7" stroke="#155247" stroke-width="2"/>
+  <path d="M672 129.5l6.2 6.2 12.8-12.8" fill="none" stroke="#155247" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="702" y="137" fill="#155247" font-size="21.5" font-weight="700">業務の電車運賃のみ合計</text>
+  <text x="672" y="196" fill="#181b18" font-size="34" font-weight="700">170 + 170 = 340</text>
+  <text x="672" y="246" fill="#155247" font-size="20" font-weight="700">フォーム③に「340」と入力</text>
+  <path d="M580 329h34v92h-34M614 375h34" fill="none" stroke="#a6271b" stroke-width="2.5"/>
+  <rect x="648" y="290" width="448" height="170" fill="#fffef8" stroke="#b6b5a8" stroke-width="1.5"/>
+  <path d="M672 316l15.1 15.1M687.1 316l-15.1 15.1" fill="none" stroke="#a6271b" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="700" y="332" fill="#a6271b" font-size="21.5" font-weight="700">次の2つは含めない</text>
+  <text x="672" y="380" fill="#181b18" font-size="18.5">・コンビニ・自販機等の買い物（物販）</text>
+  <text x="672" y="420" fill="#181b18" font-size="18.5">・チャージ（入金）やカード残高</text>
+  <rect x="648" y="478" width="448" height="58" fill="#f1e3bb" stroke="#b6b5a8"/>
+  <text x="872" y="514" text-anchor="middle" fill="#181b18" font-size="17.5" font-weight="700">券売機の「履歴印字」・アプリ画面どちらも可</text>
+</svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure></section>
 </div>
 </article>
-<article id="progress" data-guide-chapter="04" tabindex="-1" aria-labelledby="guide-ch-3"><h2 id="guide-ch-3"><span class="ordinal" aria-hidden="true">04</span><span>查进度与常见问题</span></h2>
+<article id="progress" data-guide-chapter="04" tabindex="-1" aria-labelledby="guide-ch-3"><h2 id="guide-ch-3"><span class="ordinal" aria-hidden="true">04</span><span><span class="l-zh">查进度与常见问题</span><span class="l-ja">承認状況の確認とよくある質問</span></span></h2>
 <dl class="states" id="status-list">
-<div><dt>已提交过</dt><dd>别重复填表，去「已发起」查看原单即可。</dd></div>
-<div><dt>审批中填错了</dt><dd>在「已发起」打开原单点「撤销申请」，改好重新提交。</dd></div>
-<div><dt>被退回</dt><dd>点「审批记录」看退回原因，补齐后重新提交。</dd></div>
-<div><dt>已通过</dt><dd>无误则不用操作；若发现填错，可在通过后 <span class="unit">31 天</span>内从原单申请撤销或修改（修改限 <span class="unit">1 次</span>）。</dd></div>
+<div><dt><span class="l-zh">已提交过</span><span class="l-ja">すでに申請済み</span></dt><dd><span class="l-zh">别重复填表，去「已发起」查看原单即可。</span><span class="l-ja">重複申請せず、「自分の申請（已发起）」から元の申請を確認してください。</span></dd></div>
+<div><dt><span class="l-zh">审批中填错了</span><span class="l-ja">承認中に入力ミスに気づいた</span></dt><dd><span class="l-zh">在「已发起」打开原单点「撤销申请」，改好重新提交。</span><span class="l-ja">「自分の申請（已发起）」から元の申請を開き、「取り下げ」後に修正して再提出します。</span></dd></div>
+<div><dt><span class="l-zh">被退回</span><span class="l-ja">差し戻された</span></dt><dd><span class="l-zh">点「审批记录」看退回原因，补齐后重新提交。</span><span class="l-ja">「承認履歴」で差し戻し理由を確認し、修正・補足して再提出してください。</span></dd></div>
+<div><dt><span class="l-zh">已通过</span><span class="l-ja">承認完了後</span></dt><dd><span class="l-zh">无误则不用操作；若发现填错，可在通过后 <span class="unit">31 天</span>内从原单申请撤销或修改（修改限 <span class="unit">1 次</span>）。</span><span class="l-ja">誤りがなければ手続き完了です。誤りに気づいた場合は、承認後31日以内であれば元の申請から取り下げまたは修正を申請できます（修正は1回まで）。</span></dd></div>
 </dl>
-<section id="progress-map"><figure class="operation" data-window="transit-progress-all"><figcaption><span>一图查进度：① 审批中心 → ② 已发起 → ③ 审批记录（位置示意）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：一图查进度（审批中心 → 已发起 → 审批记录）"><svg class="live-window wide" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>一图查进度：点击顶部审批中心，点左栏已发起选中原单，点右侧审批记录查看进度或退回原因，审批中填错可点底部撤销申请。</desc><defs><clipPath id="transit-progress-all-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-progress-all-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">首页</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">消息</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">文档</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">审批</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="plain" x="316" y="82">发起申请</text><text class="mark" x="552" y="82">审批中心</text><rect class="tabline" x="552" y="102" width="152" height="6" rx="2"/><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><path class="rule" d="M700 114v1394M1260 114v1394"/><rect class="ghost" x="356" y="190" width="26" height="26" rx="6"/><text class="plain" x="402" y="214">待审批</text><rect class="sel" x="322" y="254" width="360" height="64" rx="8"/><rect class="ghost" x="356" y="274" width="26" height="26" rx="6"/><text class="mark" x="402" y="298">已发起</text><rect class="ghost" x="356" y="358" width="26" height="26" rx="6"/><text class="plain" x="402" y="382">已审批</text><rect class="ghost" x="730" y="150" width="200" height="18" rx="9"/><rect class="sel" x="730" y="210" width="500" height="190" rx="10"/><text class="plain" x="754" y="268">日本电车交通费报销</text><rect class="ghost" x="754" y="310" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="346" width="180" height="14" rx="7"/><rect class="card" x="730" y="424" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="464" width="311" height="16" rx="8"/><rect class="ghost" x="754" y="524" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="560" width="160" height="14" rx="7"/><rect class="card" x="730" y="638" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="678" width="342" height="16" rx="8"/><rect class="ghost" x="754" y="738" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="774" width="160" height="14" rx="7"/><rect class="card" x="730" y="852" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="892" width="373" height="16" rx="8"/><rect class="ghost" x="754" y="952" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="988" width="160" height="14" rx="7"/><rect class="card" x="730" y="1066" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="1106" width="284" height="16" rx="8"/><rect class="ghost" x="754" y="1166" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="1202" width="160" height="14" rx="7"/><rect class="neutral" x="722" y="202" width="516" height="206" rx="10"/><rect class="paper" x="1290" y="150" width="1070" height="1330" rx="10"/><text class="mute" x="1390" y="212">审批编号：202612020001</text><text class="head" x="1390" y="306">日本电车交通费报销</text><rect class="chip" x="1990" y="264" width="154" height="54" rx="27"/><text class="mute" x="2018" y="302">审批中</text><text class="plain" x="1390" y="412">详情</text><rect class="active" x="1612" y="366" width="216" height="74" rx="8"/><text class="mark" x="1630" y="412">审批记录</text><g class="badge"><circle cx="1564" cy="402" r="38"/><text x="1564" y="418" text-anchor="middle">3</text></g><rect class="rule-bar" x="1290" y="464" width="1070" height="2" rx="0"/><circle cx="1416" cy="570" r="22" fill="#155247" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="582">已提交申请</text><text class="mute" x="1468" y="630">12月02日 14:20</text><path class="rule" d="M1416 598v128"/><circle cx="1416" cy="754" r="22" fill="#e4e1d8" stroke="#a6271b" stroke-width="3"/><text class="mark" x="1468" y="766">出行安排人确认（普通员工示例）</text><text class="mute" x="1468" y="814">处理中／退回原因看这里</text><path class="rule" d="M1416 782v128"/><circle cx="1416" cy="938" r="22" fill="#e4e1d8" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="950">财务核对票据</text><text class="mute" x="1468" y="998">待处理</text><path class="rule" d="M1290 1328h1070"/><rect class="field" x="1390" y="1368" width="224" height="68" rx="8"/><text class="plain" x="1426" y="1416">撤销申请</text><rect x="538" y="28" width="200" height="66" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="784" cy="61" r="38"/><text x="784" y="77" text-anchor="middle">1</text></g><rect x="322" y="254" width="360" height="64" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="646" cy="286" r="38"/><text x="646" y="302" text-anchor="middle">2</text></g><path class="pointer" transform="translate(1796 452) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span>点击图片放大查看细节</span><span class="zoom-tag">放大</span></span></button></figure></section>
-<details class="case" id="case-01"><summary><span class="ordinal">01</span><span>往返有两张纸质领收书，或换乘有多张车票，怎么传？</span></summary><dl class="case-body"><div><dt>怎么做</dt><dd>合并成 1 笔提交。把多张领收书摆平同框拍清，或在附件里依次全部上传，金额填总和即可。</dd></div></dl></details>
-<details class="case" id="case-02"><summary><span class="ordinal">02</span><span>同一天跑了两趟、由不同人安排的因公行程，要合并吗？</span></summary><dl class="case-body"><div><dt>怎么做</dt><dd>不要合并。同一趟往返合 1 单；不同安排人的行程分开提交，方便各自确认。</dd></div></dl></details>
-<details class="case" id="case-03"><summary><span class="ordinal">03</span><span>刷实体交通卡没有手机 App 截图，明细怎么拿？</span></summary><dl class="case-body"><div><dt>怎么做</dt><dd>在车站券売機选择「履歴印字」打印当日消费明细小票，拍照上传；金额同样只加本次因公电车扣费。</dd></div></dl></details>
+<section id="progress-map"><figure class="operation visual-plate" data-window="transit-progress-all"><figcaption><span class="l-zh">一图查进度：① 审批中心 → ② 已发起 → ③ 审批记录（位置示意）</span><span class="l-ja">1枚でわかる進捗確認：① 承認センター → ② 自分の申請 → ③ 承認履歴（画面イメージ）</span></figcaption><button class="art" type="button" data-enlarge aria-label="放大：一图查进度（审批中心 → 已发起 → 审批记录）" data-aria-ja="拡大：進捗の確認方法（承認センター → 自分の申請 → 承認履歴）"><svg class="live-window wide l-zh" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>一图查进度：点击顶部审批中心，点左栏已发起选中原单，点右侧审批记录查看进度或退回原因，审批中填错可点底部撤销申请。</desc><defs><clipPath id="transit-progress-all-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-progress-all-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">首页</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">消息</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">文档</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">审批</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="plain" x="316" y="82">发起申请</text><text class="mark" x="552" y="82">审批中心</text><rect class="tabline" x="552" y="102" width="152" height="6" rx="2"/><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><path class="rule" d="M700 114v1394M1260 114v1394"/><rect class="ghost" x="356" y="190" width="26" height="26" rx="6"/><text class="plain" x="402" y="214">待审批</text><rect class="sel" x="322" y="254" width="360" height="64" rx="8"/><rect class="ghost" x="356" y="274" width="26" height="26" rx="6"/><text class="mark" x="402" y="298">已发起</text><rect class="ghost" x="356" y="358" width="26" height="26" rx="6"/><text class="plain" x="402" y="382">已审批</text><rect class="ghost" x="730" y="150" width="200" height="18" rx="9"/><rect class="sel" x="730" y="210" width="500" height="190" rx="10"/><text class="plain" x="754" y="268">日本电车交通费报销</text><rect class="ghost" x="754" y="310" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="346" width="180" height="14" rx="7"/><rect class="card" x="730" y="424" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="464" width="311" height="16" rx="8"/><rect class="ghost" x="754" y="524" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="560" width="160" height="14" rx="7"/><rect class="card" x="730" y="638" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="678" width="342" height="16" rx="8"/><rect class="ghost" x="754" y="738" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="774" width="160" height="14" rx="7"/><rect class="card" x="730" y="852" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="892" width="373" height="16" rx="8"/><rect class="ghost" x="754" y="952" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="988" width="160" height="14" rx="7"/><rect class="card" x="730" y="1066" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="1106" width="284" height="16" rx="8"/><rect class="ghost" x="754" y="1166" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="1202" width="160" height="14" rx="7"/><rect class="neutral" x="722" y="202" width="516" height="206" rx="10"/><rect class="paper" x="1290" y="150" width="1070" height="1330" rx="10"/><text class="mute" x="1390" y="212">审批编号：202612020001</text><text class="head" x="1390" y="306">日本电车交通费报销</text><rect class="chip" x="1990" y="264" width="154" height="54" rx="27"/><text class="mute" x="2018" y="302">审批中</text><text class="plain" x="1390" y="412">详情</text><rect class="active" x="1612" y="366" width="216" height="74" rx="8"/><text class="mark" x="1630" y="412">审批记录</text><g class="badge"><circle cx="1564" cy="402" r="38"/><text x="1564" y="418" text-anchor="middle">3</text></g><rect class="rule-bar" x="1290" y="464" width="1070" height="2" rx="0"/><circle cx="1416" cy="570" r="22" fill="#155247" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="582">已提交申请</text><text class="mute" x="1468" y="630">12月02日 14:20</text><path class="rule" d="M1416 598v128"/><circle cx="1416" cy="754" r="22" fill="#e4e1d8" stroke="#a6271b" stroke-width="3"/><text class="mark" x="1468" y="766">出行安排人确认（普通员工示例）</text><text class="mute" x="1468" y="814">处理中／退回原因看这里</text><path class="rule" d="M1416 782v128"/><circle cx="1416" cy="938" r="22" fill="#e4e1d8" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="950">财务核对票据</text><text class="mute" x="1468" y="998">待处理</text><path class="rule" d="M1290 1328h1070"/><rect class="field" x="1390" y="1368" width="240" height="68" rx="8"/><text class="plain" x="1426" y="1416">撤销申请</text><rect x="538" y="28" width="200" height="66" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="784" cy="61" r="38"/><text x="784" y="77" text-anchor="middle">1</text></g><rect x="322" y="254" width="360" height="64" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="646" cy="286" r="38"/><text x="646" y="302" text-anchor="middle">2</text></g><path class="pointer" transform="translate(1796 452) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><svg class="live-window wide l-ja" viewBox="0 0 2400 1510" aria-hidden="true" focusable="false"><desc>進捗の確認方法：上部の「承認センター」→ 左の「自分の申請（已发起）」→ 右の「承認履歴」で状況や差し戻し理由を確認。承認中の修正は下の「取り下げ」から行います。</desc><defs><clipPath id="transit-progress-all-ja-clip"><rect x="1" y="1" width="2398" height="1508" rx="12"/></clipPath></defs><rect class="window" x="1" y="1" width="2398" height="1508" rx="12"/><g clip-path="url(#transit-progress-all-ja-clip)"><rect class="left" x="2" y="2" width="280" height="1506" rx="0"/><rect class="chrome" x="282" y="2" width="2115" height="112" rx="0"/><path class="rule" d="M282 2v1506M282 114h2115"/><rect class="ghost" x="24" y="30" width="128" height="24" rx="7"/><rect class="ghost" x="24" y="88" width="233" height="49" rx="10"/><rect class="ghost" x="36" y="178" width="28" height="28" rx="6"/><text class="mute" x="80" y="202">ホーム</text><rect class="ghost" x="36" y="244" width="28" height="28" rx="6"/><text class="mute" x="80" y="268">メッセージ</text><rect class="ghost" x="36" y="310" width="28" height="28" rx="6"/><text class="mute" x="80" y="334">ドキュメント</text><rect class="sel" x="24" y="364" width="233" height="50" rx="8"/><rect class="ghost" x="36" y="376" width="28" height="28" rx="6"/><text class="mark" x="80" y="400">承認</text><rect class="ghost" x="36" y="442" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="452" width="144" height="14" rx="7"/><rect class="ghost" x="36" y="508" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="518" width="105" height="14" rx="7"/><rect class="ghost" x="36" y="574" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="584" width="136" height="14" rx="7"/><rect class="ghost" x="36" y="640" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="650" width="97" height="14" rx="7"/><rect class="ghost" x="36" y="706" width="28" height="28" rx="6"/><rect class="ghost" x="80" y="716" width="128" height="14" rx="7"/><rect class="ghost" x="28" y="1420" width="44" height="44" rx="22"/><text class="plain" x="316" y="82">申請を作成</text><text class="mark" x="552" y="82">承認センター</text><rect class="tabline" x="552" y="102" width="152" height="6" rx="2"/><rect class="ghost" x="2240" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2290" y="50" width="36" height="36" rx="18"/><rect class="ghost" x="2340" y="50" width="36" height="36" rx="18"/><path class="rule" d="M700 114v1394M1260 114v1394"/><rect class="ghost" x="356" y="190" width="26" height="26" rx="6"/><text class="plain" x="402" y="214">承認待ち</text><rect class="sel" x="322" y="254" width="360" height="64" rx="8"/><rect class="ghost" x="356" y="274" width="26" height="26" rx="6"/><text class="mark" x="402" y="298">自分の申請</text><rect class="ghost" x="356" y="358" width="26" height="26" rx="6"/><text class="plain" x="402" y="382">承認済み</text><rect class="ghost" x="730" y="150" width="200" height="18" rx="9"/><rect class="sel" x="730" y="210" width="500" height="190" rx="10"/><text class="plain" x="754" y="268">電車代の精算</text><rect class="ghost" x="754" y="310" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="346" width="180" height="14" rx="7"/><rect class="card" x="730" y="424" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="464" width="311" height="16" rx="8"/><rect class="ghost" x="754" y="524" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="560" width="160" height="14" rx="7"/><rect class="card" x="730" y="638" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="678" width="342" height="16" rx="8"/><rect class="ghost" x="754" y="738" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="774" width="160" height="14" rx="7"/><rect class="card" x="730" y="852" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="892" width="373" height="16" rx="8"/><rect class="ghost" x="754" y="952" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="988" width="160" height="14" rx="7"/><rect class="card" x="730" y="1066" width="500" height="190" rx="10"/><rect class="ghost" x="754" y="1106" width="284" height="16" rx="8"/><rect class="ghost" x="754" y="1166" width="300" height="14" rx="7"/><rect class="ghost" x="754" y="1202" width="160" height="14" rx="7"/><rect class="neutral" x="722" y="202" width="516" height="206" rx="10"/><rect class="paper" x="1290" y="150" width="1070" height="1330" rx="10"/><text class="mute" x="1390" y="212">申請番号：202612020001</text><text class="head" x="1390" y="306">電車代の精算</text><rect class="chip" x="1990" y="264" width="154" height="54" rx="27"/><text class="mute" x="2018" y="302">承認中</text><text class="plain" x="1390" y="412">申請内容</text><rect class="active" x="1612" y="366" width="216" height="74" rx="8"/><text class="mark" x="1630" y="412">承認履歴</text><g class="badge"><circle cx="1564" cy="402" r="38"/><text x="1564" y="418" text-anchor="middle">3</text></g><rect class="rule-bar" x="1290" y="464" width="1070" height="2" rx="0"/><circle cx="1416" cy="570" r="22" fill="#155247" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="582">申請を提出済み</text><text class="mute" x="1468" y="630">12月02日 14:20</text><path class="rule" d="M1416 598v128"/><circle cx="1416" cy="754" r="22" fill="#e4e1d8" stroke="#a6271b" stroke-width="3"/><text class="mark" x="1468" y="766">外出依頼者の確認（基本ルート例）</text><text class="mute" x="1468" y="814">承認中・差し戻し理由はこちらで確認</text><path class="rule" d="M1416 782v128"/><circle cx="1416" cy="938" r="22" fill="#e4e1d8" stroke="#b6b5a8" stroke-width="3"/><text class="plain" x="1468" y="950">経理による領収書等の確認</text><text class="mute" x="1468" y="998">処理待ち</text><path class="rule" d="M1290 1328h1070"/><rect class="field" x="1390" y="1368" width="240" height="68" rx="8"/><text class="plain" x="1426" y="1416">取り下げ</text><rect x="538" y="28" width="260" height="66" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="836" cy="61" r="38"/><text x="836" y="77" text-anchor="middle">1</text></g><rect x="322" y="254" width="360" height="64" rx="8" fill="none" stroke="#155247" stroke-width="4"/><g class="badge"><circle cx="646" cy="286" r="38"/><text x="646" y="302" text-anchor="middle">2</text></g><path class="pointer" transform="translate(1796 452) scale(3)" d="M0 0l26 12-11 4-6 11z"/></g></svg><span class="fig-zoom-bar" aria-hidden="true"><span><span class="l-zh">点击图片放大查看细节</span><span class="l-ja">クリックで拡大表示</span></span><span class="zoom-tag"><span class="l-zh">放大</span><span class="l-ja">拡大</span></span></span></button></figure></section>
+<details class="case" id="case-01"><summary><span class="ordinal">01</span><span><span class="l-zh">往返有两张纸质领收书，或换乘有多张车票，怎么传？</span><span class="l-ja">往復できっぷの領収書が2枚（または乗り換えで複数枚）ある場合</span></span></summary><dl class="case-body"><div class="l-zh"><dt>怎么做</dt><dd>合并成 1 笔提交。把多张领收书摆平同框拍清，或在附件里依次全部上传，金额填总和即可。</dd></div><div class="l-ja"><dt>申請方法</dt><dd>同じ外出の往復は1件にまとめて申請します。領収書をすべて1つの申請に添付し、合計運賃を入力してください。</dd></div><div class="l-ja"><dt>撮影のコツ</dt><dd>1枚ずつ撮影しても、並べて1枚にまとめて撮影しても構いません。日付・金額（円）がはっきり読めるようにしてください。</dd></div></dl></details>
+<details class="case" id="case-02"><summary><span class="ordinal">02</span><span><span class="l-zh">同一天跑了两趟、由不同人安排的因公行程，要合并吗？</span><span class="l-ja">同じ日に、別々の依頼者から2件の業務外出を依頼された場合</span></span></summary><dl class="case-body"><div class="l-zh"><dt>怎么做</dt><dd>不要合并。同一趟往返合 1 单；不同安排人的行程分开提交，方便各自确认。</dd></div><div class="l-ja"><dt>申請方法</dt><dd>依頼者が異なるため、用件ごとに分けて2件申請し、それぞれの外出依頼者を選択してください。</dd></div><div class="l-ja"><dt>添付書類</dt><dd>交通系ICカードの当日履歴を使う場合、両方の申請に同じ履歴画像を添付し、それぞれの申請には該当する移動の運賃のみ記入します。</dd></div></dl></details>
+<details class="case" id="case-03"><summary><span class="ordinal">03</span><span><span class="l-zh">刷实体交通卡没有手机 App 截图，明细怎么拿？</span><span class="l-ja">物理ICカード（Suica／PASMO等）で、アプリ履歴がない場合</span></span></summary><dl class="case-body"><div class="l-zh"><dt>怎么做</dt><dd>在车站券売機选择「履歴印字」打印当日消费明细小票，拍照上传；金额同样只加本次因公电车扣费。</dd></div><div class="l-ja"><dt>取得方法</dt><dd>駅の自動券売機で「履歴表示」→「履歴印字」を選び、当日分が印字された用紙を撮影して添付してください。</dd></div><div class="l-ja"><dt>注意点</dt><dd>ICカードのチャージ（入金）領収書や残高画面のみでは精算できません。利用駅と運賃がわかる履歴が必要です。</dd></div></dl></details>
 </article>
-</div></div></main><footer><div class="site-foot">本手册对应 Lark「日本电车交通费报销」配置；正式全员开放前如在实验区测试，请勿提交真实报销，疑问请联系财务。 <a href="#top">回到顶部</a></div></footer>
-<dialog aria-labelledby="guide-window-title" data-guide-viewer><div class="viewer-head"><h2 id="guide-window-title">查看大图</h2><button type="button" data-close>关闭</button></div><div class="viewport" tabindex="0" role="region" aria-label="放大图，可滚动"></div></dialog>
+</div></div></main><footer><div class="site-foot"><span class="l-zh">本手册对应 Lark「日本电车交通费报销」配置；正式全员开放前如在实验区测试，请勿提交真实报销，疑问请联系财务。</span><span class="l-ja">本ページは社内手順のご案内用です。正式公開後はLark「経理（财务）」から申請してください（テスト用カテゴリ「实验区」からは実費を申請しないでください）。</span> <a href="#top">回到顶部</a></div></footer>
+<dialog aria-labelledby="guide-window-title" data-guide-viewer><div class="viewer-head"><h2 id="guide-window-title"><span class="l-zh">查看大图</span><span class="l-ja">拡大表示</span></h2><button type="button" data-close><span class="l-zh">关闭</span><span class="l-ja">閉じる</span></button></div><div class="viewport" tabindex="0" role="region" aria-label="放大图，可滚动" data-aria-ja="拡大図（スクロール可能）"></div></dialog>
 <script>
 /* GUIDE-NAV-START */
 (function(){
@@ -580,7 +758,7 @@ var navs=[].slice.call(document.querySelectorAll('[data-guide-nav]'));
 var narrow=matchMedia('(max-width:800px)');
 function linksOf(kind){var nav=document.querySelector('[data-guide-nav="'+kind+'"]');return nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];}
 var side=linksOf('side'),hand=linksOf('mobile');
-var label=document.createElement('span');label.className='reading';label.textContent='正在查看';label.setAttribute('aria-hidden','true');
+var label=document.createElement('span');label.className='reading';label.textContent=(root.getAttribute('data-lang')==='ja'?'閲覧中':'正在查看');label.setAttribute('aria-hidden','true');
 var activeChapter=null,landing=null,frame=0,syncFrame=0;
 function byId(id){return id?document.getElementById(id):null;}
 function hashTarget(hash){var id=hash.charAt(0)==='#'?hash.slice(1):hash;if(!id)return null;try{id=decodeURIComponent(id);}catch(e){}return document.getElementById(id);}
@@ -589,7 +767,7 @@ function rendered(el){return !!(el.offsetParent||el.getClientRects().length);}
 function barHeight(){return narrow.matches&&mobile?mobile.getBoundingClientRect().height:0;}
 function setOffset(){root.style.setProperty('--guide-offset',Math.ceil(barHeight())+'px');}
 function readingLine(){if(narrow.matches&&mobile){var r=mobile.getBoundingClientRect();if(r.top<=0.5)return r.bottom+24;}return 140;}
-function headingText(h){var s=h.children;return s.length>1?s[0].textContent+' '+s[1].textContent:h.textContent;}
+function headingText(h){var s=h.children,lg=root.getAttribute('data-lang')||'zh';if(s.length>1){var sp=s[1].querySelector('.l-'+lg);return s[0].textContent+' '+(sp?sp.textContent:s[1].textContent);}return h.textContent;}
 function showChapter(ch){
   if(!ch)return;
   activeChapter=ch;
@@ -694,11 +872,11 @@ if(viewer){
   [].forEach.call(document.querySelectorAll('[data-enlarge]'),function(button){
     button.addEventListener('click',function(){
       trigger=button;
-      var clone=button.firstElementChild.cloneNode(true),name=button.getAttribute('aria-label');
+      var lg=root.getAttribute('data-lang')||'zh',srcEl=button.querySelector('svg.l-'+lg+',img.l-'+lg)||button.firstElementChild,clone=srcEl.cloneNode(true),name=button.getAttribute('aria-label');
       remap(clone);
       if(clone.localName==='svg'){clone.removeAttribute('aria-hidden');clone.setAttribute('role','img');clone.setAttribute('aria-label',name);}
       viewport.replaceChildren(clone);
-      title.textContent=(name||'查看大图').replace(/^放大：/,'');
+      var defT=(root.getAttribute('data-lang')==='ja'?'拡大表示':'查看大图');title.textContent=(name||defT).replace(/^(放大：|拡大：)/,'');
       viewer.showModal();
       closeButton.focus();
       focusActive(clone);
@@ -708,10 +886,186 @@ if(viewer){
   closeButton.addEventListener('click',function(){viewer.close();});
   viewer.addEventListener('click',function(e){if(e.target===viewer)viewer.close();});
   viewer.addEventListener('close',function(){
-    viewport.replaceChildren();title.textContent='查看大图';
+    viewport.replaceChildren();title.textContent=(root.getAttribute('data-lang')==='ja'?'拡大表示':'查看大图');
     if(trigger){trigger.focus({preventScroll:true});trigger=null;}
   });
 }
 })();
 /* GUIDE-NAV-END */
+</script><script>
+/* Bilingual ZH/JA Controller for Lark Approval Guides */
+(function () {
+  'use strict';
+  var KEY = 'approvalGuideLang';
+  var root = document.documentElement;
+
+  function detectInitialLang() {
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      if (q === 'ja' || q === 'zh') {
+        try { localStorage.setItem(KEY, q); } catch (e) {}
+        return q;
+      }
+      var saved = localStorage.getItem(KEY);
+      if (saved === 'ja' || saved === 'zh') return saved;
+    } catch (e) {}
+    return 'zh';
+  }
+
+  function applyLang(lang, updateUrl) {
+    lang = lang === 'ja' ? 'ja' : 'zh';
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang === 'ja' ? 'ja' : 'zh-CN');
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+
+    // Update document title
+    var t = root.getAttribute('data-title-' + lang);
+    if (t) document.title = t;
+
+    // Update toggle buttons
+    var btns = document.querySelectorAll('[data-set-lang]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-set-lang') === lang ? 'true' : 'false');
+    }
+
+    // Update elements with data-ja / data-zh text swaps (including SVG <text>, <tspan>, <desc>, <title>)
+    var swapText = document.querySelectorAll('[data-ja]');
+    for (var j = 0; j < swapText.length; j++) {
+      var el = swapText[j];
+      if (!el.hasAttribute('data-zh')) {
+        // Capture direct text nodes only if element has child tspans, otherwise textContent
+        if (el.children && el.children.length > 0 && el.namespaceURI === 'http://www.w3.org/2000/svg') {
+          var firstText = '';
+          for (var c = 0; c < el.childNodes.length; c++) {
+            if (el.childNodes[c].nodeType === 3) { firstText = el.childNodes[c].nodeValue; break; }
+          }
+          el.setAttribute('data-zh', firstText);
+          el.setAttribute('data-first-text-only', '1');
+        } else {
+          el.setAttribute('data-zh', el.textContent);
+        }
+      }
+      var val = el.getAttribute('data-' + lang);
+      if (val !== null) {
+        if (el.getAttribute('data-first-text-only') === '1') {
+          for (var k = 0; k < el.childNodes.length; k++) {
+            if (el.childNodes[k].nodeType === 3) { el.childNodes[k].nodeValue = val; break; }
+          }
+        } else {
+          el.textContent = val;
+        }
+      }
+      // Optional SVG font-size / x tuning per language
+      if (el.hasAttribute('data-ja-size')) {
+        if (!el.hasAttribute('data-zh-size')) el.setAttribute('data-zh-size', el.style.fontSize || '');
+        el.style.fontSize = lang === 'ja' ? el.getAttribute('data-ja-size') : el.getAttribute('data-zh-size');
+      }
+      if (el.hasAttribute('data-ja-x')) {
+        if (!el.hasAttribute('data-zh-x')) el.setAttribute('data-zh-x', el.getAttribute('x') || '');
+        el.setAttribute('x', lang === 'ja' ? el.getAttribute('data-ja-x') : el.getAttribute('data-zh-x'));
+      }
+    }
+
+    // Update aria-label & alt attributes
+    var ariaEls = document.querySelectorAll('[data-aria-ja]');
+    for (var a = 0; a < ariaEls.length; a++) {
+      var ae = ariaEls[a];
+      if (!ae.hasAttribute('data-aria-zh')) ae.setAttribute('data-aria-zh', ae.getAttribute('aria-label') || '');
+      ae.setAttribute('aria-label', ae.getAttribute('data-aria-' + lang) || '');
+    }
+    var altEls = document.querySelectorAll('[data-alt-ja]');
+    for (var b = 0; b < altEls.length; b++) {
+      var be = altEls[b];
+      if (!be.hasAttribute('data-alt-zh')) be.setAttribute('data-alt-zh', be.getAttribute('alt') || '');
+      be.setAttribute('alt', be.getAttribute('data-alt-' + lang) || '');
+    }
+
+    // Update bilingual videos & posters
+    var vids = document.querySelectorAll('video[data-src-ja]');
+    for (var v = 0; v < vids.length; v++) {
+      var vid = vids[v];
+      var nextSrc = vid.getAttribute('data-src-' + lang);
+      var nextPoster = vid.getAttribute('data-poster-' + lang);
+      if (nextPoster && vid.getAttribute('poster') !== nextPoster) {
+        vid.setAttribute('poster', nextPoster);
+      }
+      if (nextSrc && vid.getAttribute('src') !== nextSrc) {
+        try { vid.pause(); } catch (e) {}
+        vid.setAttribute('src', nextSrc);
+        var sourceEl = vid.querySelector('source');
+        if (sourceEl) sourceEl.setAttribute('src', nextSrc);
+        var fbLink = vid.querySelector('a');
+        if (fbLink) fbLink.setAttribute('href', nextSrc);
+        try { vid.load(); } catch (e) {}
+      }
+    }
+
+    // Propagate ?lang= on internal site links (works across GitHub Pages & file://)
+    var links = document.querySelectorAll('a[href]');
+    for (var l = 0; l < links.length; l++) {
+      var href = links[l].getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^https?:\/\//i.test(href) || /^mailto:/i.test(href) || /\.mp4($|\?)/i.test(href)) continue;
+      if (!links[l].hasAttribute('data-base-href')) links[l].setAttribute('data-base-href', href);
+      var base = links[l].getAttribute('data-base-href');
+      var parts = base.split('#');
+      var pathOnly = parts[0].replace(/([?&])lang=(zh|ja)(&|$)/, function (_, p1, _p2, p3) { return p3 ? p1 : ''; }).replace(/[?&]$/, '');
+      var sep = pathOnly.indexOf('?') >= 0 ? '&' : '?';
+      var nextHref = (lang === 'ja' ? pathOnly + sep + 'lang=ja' : pathOnly) + (parts[1] ? '#' + parts[1] : '');
+      links[l].setAttribute('href', nextHref);
+    }
+
+    // Update dynamic guide-nav "正在查看 / 閲覧中" label if present
+    var reading = document.querySelector('.reading');
+    if (reading) reading.textContent = lang === 'ja' ? '閲覧中' : '正在查看';
+
+    // Update mobile TOC active chapter label
+    var curEl = document.querySelector('[data-guide-current]');
+    var activeLink = document.querySelector('.side-toc a[aria-current="location"], .mobile-toc a[aria-current="location"]');
+    if (curEl && activeLink) {
+      var targetId = (activeLink.getAttribute('href') || '').replace(/^#/, '');
+      var art = targetId ? document.getElementById(targetId) : null;
+      var h2 = art && art.querySelector('h2');
+      if (h2) {
+        var ord = h2.querySelector('.ordinal');
+        var activeSpan = h2.querySelector('.l-' + lang);
+        if (ord && activeSpan) curEl.textContent = ord.textContent.trim() + ' ' + activeSpan.textContent.trim();
+      }
+    }
+
+    if (updateUrl && window.history && history.replaceState) {
+      try {
+        var u = new URL(location.href);
+        if (lang === 'ja') u.searchParams.set('lang', 'ja');
+        else u.searchParams.delete('lang');
+        history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    }
+
+    try {
+      window.dispatchEvent(new CustomEvent('approval-guide:langchange', { detail: { lang: lang } }));
+    } catch (e) {}
+  }
+
+  function bind() {
+    var btns = document.querySelectorAll('[data-set-lang]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        applyLang(this.getAttribute('data-set-lang'), true);
+      });
+    }
+    applyLang(detectInitialLang(), false);
+  }
+
+  // Apply data-lang immediately to avoid flash before DOMContentLoaded
+  root.setAttribute('data-lang', detectInitialLang());
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+
+  window.__approvalGuideSetLang = applyLang;
+})();
+
 </script></body></html>

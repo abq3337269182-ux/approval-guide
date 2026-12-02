@@ -1,0 +1,68 @@
+/* Shared Bilingual ZH/JA Styles & Topbar Language Switcher */
+html[data-lang="zh"] .l-ja,
+html:not([data-lang]) .l-ja { display: none !important; }
+html[data-lang="ja"] .l-zh { display: none !important; }
+
+html[data-lang="ja"] {
+  --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif SC", serif;
+  --sans: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Microsoft YaHei", sans-serif;
+}
+html[data-lang="ja"] body,
+html[data-lang="ja"] .approval-site,
+html[data-lang="ja"] .task-first {
+  font-family: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Microsoft YaHei", sans-serif;
+}
+html[data-lang="ja"] h1,
+html[data-lang="ja"] h2,
+html[data-lang="ja"] .task-first h1,
+html[data-lang="ja"] .purchase-route h2 {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif SC", serif;
+  font-feature-settings: "palt" 1;
+}
+
+.header-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1.5px solid #155247;
+  background: #fffef8;
+  border-radius: 3px;
+  overflow: hidden;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.lang-switch button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #155247;
+  font: 700 15px/1 "Hiragino Sans", "Yu Gothic UI", "Microsoft YaHei", sans-serif;
+  min-height: 36px;
+  min-width: 58px;
+  padding: 0 12px;
+  cursor: pointer;
+  transition: background-color .12s ease, color .12s ease;
+}
+.lang-switch button + button {
+  border-left: 1.5px solid #155247;
+}
+.lang-switch button[aria-pressed="true"] {
+  background: #155247;
+  color: #ffffff;
+}
+.lang-switch button:hover:not([aria-pressed="true"]) {
+  background: #e7f0e7;
+}
+.lang-switch button:focus-visible {
+  outline: 3px solid #0057b8;
+  outline-offset: -3px;
+}
+@media (max-width: 560px) {
+  .header-tools { gap: 8px; }
+  .lang-switch button { font-size: 14px; min-width: 52px; padding: 0 10px; min-height: 36px; }
+}
