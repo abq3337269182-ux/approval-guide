@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本电车费用报销</title>
+<link rel="stylesheet" href="../base.css"><link rel="stylesheet" href="../system.css"><link rel="stylesheet" href="../task-first.css"><link rel="stylesheet" href="../site.css">
+<style>
+.approval-transit { --guide-action:#155247; --guide-mark:#f1e3bb; background:#faf7ef; color:#181b18; font:24px/1.55 "Microsoft YaHei","Segoe UI",sans-serif; }
+.approval-transit > main { max-width:1280px; padding-inline:24px; }
+.approval-transit h1 { color:inherit; font:600 80px/1.11 "Noto Serif SC","Songti SC",SimSun,serif; margin-bottom:24px; }
+.approval-transit .transit-card { background:#fffef8; border:1px solid #b6b5a8; padding:0; margin:0; }
+.approval-transit .transit-action { margin:0; padding:12px 16px; background:var(--guide-action); color:#fff; font-size:1.15em; line-height:1.35; }
+.approval-transit .transit-card p { margin:16px; }
+.approval-transit .transit-warning { padding:12px; background:var(--guide-mark); color:#181b18; font-weight:700; }
+.approval-transit .transit-boundary { padding-top:16px; border-top:1px solid #b6b5a8; color:#4b504b; display:flex; flex-wrap:wrap; align-items:center; gap:4px 16px; }
+.approval-transit .transit-link { display:inline-flex; align-items:center; min-height:44px; color:#0057b8; font-weight:700; text-decoration:underline; text-underline-offset:.18em; }
+.approval-transit .transit-link:focus-visible { outline:3px solid #0057b8; outline-offset:4px; }
+.approval-transit :is(#which,#before-submit) { scroll-margin-block-start:80px; }
+@media (max-width:560px) {
+  .approval-transit { font-size:20px; line-height:1.5; }
+  .approval-transit > main { padding-inline:16px; }
+  .approval-transit h1 { font-size:56px; }
+  .approval-transit .transit-card p { margin:12px; }
+  .approval-transit .transit-boundary { padding-top:12px; gap:4px 12px; }
+}
+</style>
+</head>
+<body class="task-first approval-site approval-transit">
+<header class="site-header"><a href="../">审批说明首页</a><span>Lark 审批</span></header>
+<main id="top">
+  <h1>日本电车费用报销</h1>
+  <section class="transit-card" aria-labelledby="which">
+    <h2 class="transit-action" id="which">先向财务确认正式入口</h2>
+    <p class="transit-warning">Lark 里的电车试验表不要提交；不要改走「个人垫付」。</p>
+    <p id="before-submit">确认后，按正式表单要求填写并提交。</p>
+    <p class="transit-boundary"><span>机票、打车、住宿不走电车入口。</span><a class="transit-link" href="../personal/#trip">查看机票、打车、住宿怎么报</a></p>
+  </section>
+  <span id="empty" hidden></span>
+</main>
+<footer><div class="site-foot">本站只提供说明，实际申请和审批在 Lark 办理。 <a href="#top">回到顶部</a></div></footer>
+</body>
+</html>
