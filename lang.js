@@ -4,24 +4,39 @@
   var KEY = 'approvalGuideLang';
   var root = document.documentElement;
 
-  function detectInitialLang() {
+  function defaultBrowserLang() {
     try {
-      var q = new URLSearchParams(location.search).get('lang');
-      if (q === 'ja' || q === 'zh') {
-        try { localStorage.setItem(KEY, q); } catch (e) {}
-        return q;
-      }
-      var saved = localStorage.getItem(KEY);
-      if (saved === 'ja' || saved === 'zh') return saved;
+      var nav = (navigator.language || navigator.userLanguage || '').toLowerCase();
+      if (nav === 'ja' || nav.indexOf('ja-') === 0) return 'ja';
     } catch (e) {}
     return 'zh';
   }
 
-  function applyLang(lang, updateUrl) {
+  function detectInitialLang() {
+    // Clear legacy localStorage trap from earlier version so bare URLs never stay stuck in JA for ZH users
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      if (q === 'ja' || q === 'zh') return q;
+      var saved = sessionStorage.getItem(KEY);
+      if (saved === 'ja' || saved === 'zh') return saved;
+    } catch (e) {}
+    return defaultBrowserLang();
+  }
+
+  function applyLang(lang, isManual) {
     lang = lang === 'ja' ? 'ja' : 'zh';
     root.setAttribute('data-lang', lang);
     root.setAttribute('lang', lang === 'ja' ? 'ja' : 'zh-CN');
-    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    root.setAttribute('translate', 'no');
+    if (root.classList) root.classList.add('notranslate');
+    if (document.body) {
+      document.body.setAttribute('translate', 'no');
+      if (document.body.classList) document.body.classList.add('notranslate');
+    }
+    if (isManual) {
+      try { sessionStorage.setItem(KEY, lang); } catch (e) {}
+    }
 
     // Update document title
     var t = root.getAttribute('data-title-' + lang);
@@ -106,6 +121,7 @@
     }
 
     // Propagate ?lang= on internal site links (works across GitHub Pages & file://)
+    var defLang = defaultBrowserLang();
     var links = document.querySelectorAll('a[href]');
     for (var l = 0; l < links.length; l++) {
       var href = links[l].getAttribute('href');
@@ -115,7 +131,7 @@
       var parts = base.split('#');
       var pathOnly = parts[0].replace(/([?&])lang=(zh|ja)(&|$)/, function (_, p1, _p2, p3) { return p3 ? p1 : ''; }).replace(/[?&]$/, '');
       var sep = pathOnly.indexOf('?') >= 0 ? '&' : '?';
-      var nextHref = (lang === 'ja' ? pathOnly + sep + 'lang=ja' : pathOnly) + (parts[1] ? '#' + parts[1] : '');
+      var nextHref = (lang !== defLang ? pathOnly + sep + 'lang=' + lang : pathOnly) + (parts[1] ? '#' + parts[1] : '');
       links[l].setAttribute('href', nextHref);
     }
 
@@ -137,10 +153,10 @@
       }
     }
 
-    if (updateUrl && window.history && history.replaceState) {
+    if (isManual && window.history && history.replaceState) {
       try {
         var u = new URL(location.href);
-        if (lang === 'ja') u.searchParams.set('lang', 'ja');
+        if (lang !== defLang) u.searchParams.set('lang', lang);
         else u.searchParams.delete('lang');
         history.replaceState(history.state, '', u.pathname + u.search + u.hash);
       } catch (e) {}
